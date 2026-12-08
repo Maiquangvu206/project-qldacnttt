@@ -21,6 +21,12 @@ Xem nhiệm vụ cụ thể của từng thành viên trong [danh sách nhóm](.
 
 ## Tài liệu dự án
 
+- [TASK01 — Xác định phạm vi dự án NCKH](./projects/01-nckh/01-pham-vi-du-an/)
+  - **01** — Vũ Mai Quang
+  - **02** — Đỗ Minh Tiên
+  - **03** — Phan Hoàng Lê Vy
+  - **04** — Đỗ Minh Hiếu
+  - **05** — Lê Thị Thu Huyền
 - [Tôn chỉ và phạm vi dự án](./docs/01_project_charter/)
 - [Kế hoạch công việc, tiến độ, chi phí và nhân lực](./docs/02_ke_hoach/)
 - [Theo dõi tiến độ và quản lý rủi ro](./docs/03_giam_sat_rui_ro/)
