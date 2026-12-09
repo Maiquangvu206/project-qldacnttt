@@ -46,3 +46,41 @@
 - **Giả định:** Dữ liệu kiểm thử là dữ liệu giả lập. Sinh viên nhập mục tiêu và thời gian rảnh. Nhóm có quyền sử dụng dịch vụ AI phù hợp hoặc có thể dùng phản hồi mô phỏng để kiểm thử luồng.
 - **Thời gian và nhân lực:** Năm thành viên hiện có đảm nhiệm công việc trong lịch học phần. Mốc bốn tuần là đề xuất, tính từ khi nhóm chốt phạm vi.
 - **Công nghệ:** Nhóm sẽ chọn nền tảng và dịch vụ AI sau khi thử. Trước khi hiện lịch, ứng dụng kiểm tra đề xuất theo các quy tắc xếp lịch ở trên.
+
+## Dữ liệu và điều kiện đầu vào
+
+| Dữ liệu | Trường dùng trong demo | Cách xử lý khi thiếu hoặc sai |
+| --- | --- | --- |
+| Nhiệm vụ | Tên việc, hạn hoàn thành, mức ưu tiên | Chỉ rõ trường cần sửa trước khi tạo lịch |
+| Giờ rảnh | Ngày, giờ bắt đầu, giờ kết thúc | Báo lỗi nếu giờ kết thúc bằng hoặc sớm hơn giờ bắt đầu |
+| Gợi ý từ AI | Tên bước học, thời lượng tính bằng phút | Giữ dữ liệu đầu vào và cho thử lại hoặc nhập việc bằng tay |
+| Phiên học | Nhiệm vụ tương ứng, giờ bắt đầu, giờ kết thúc | Kiểm tra giờ rảnh, hạn và trùng giờ trước khi lưu |
+| Tiến độ | Việc đã hoàn thành và việc còn lại | Giữ phần đã hoàn thành khi lập lại lịch |
+
+### Quy tắc trong các trường hợp dễ nhầm
+
+- Hai phiên có thể liền nhau. Một phiên kết thúc 20:00 và phiên sau bắt đầu 20:00 không tính là trùng.
+- Nếu còn 60 phút trước hạn và có hai việc cùng cần 60 phút, ứng dụng chỉ xếp một việc. Việc còn lại phải xuất hiện riêng trong danh sách chưa xếp.
+- Nếu khung giờ kết thúc đúng vào hạn nộp, phiên học có thể kết thúc ở thời điểm đó. Phiên kết thúc muộn hơn phải báo lỗi.
+- Khi sinh viên chỉnh lịch, ứng dụng kiểm tra cả vị trí mới lẫn các phiên đã có. Việc chỉnh chưa hợp lệ không được xác nhận.
+
+## Hướng dẫn chạy năm ca nghiệm thu
+
+Dùng dữ liệu giả lập và cố định phản hồi AI theo từng ca. Ghi giờ theo định dạng 24 giờ để người khác đọc lại được. Bảng dưới đây bổ sung thao tác cho các mã nghiệm thu đã nêu ở trên.
+
+| Mã | Dữ liệu và thao tác cụ thể | Minh chứng lưu khi chạy |
+| --- | --- | --- |
+| NT-01 | Hai việc 30 và 60 phút cùng hạn thứ Sáu 17:00. Chỉ có một khung rảnh thứ Năm 19:00–21:00. Tạo rồi xác nhận lịch. | Lịch có hai phiên, đủ 90 phút và không trùng giờ |
+| NT-02 | Hai việc cùng dài 60 phút và cùng hạn. Cho việc A ưu tiên cao hơn B. Chỉ mở thứ Năm 19:00–20:00. | Việc A được xếp. Việc B còn 60 phút và nằm trong danh sách chưa xếp |
+| NT-03 | Đánh dấu việc A đã xong. Đổi hạn việc B từ thứ Sáu sang thứ Năm 18:00. Thêm khung thứ Năm 16:00–17:00 và lập lại lịch cho việc B dài 60 phút. | Trạng thái A giữ nguyên. B chuyển vào 16:00–17:00 |
+| NT-04 | Chạy một lượt với AI hết thời gian chờ. Chạy lượt khác với dữ liệu gợi ý có thời lượng âm. | Thông báo lỗi và dữ liệu đầu vào vẫn còn để thử lại hoặc nhập tay |
+| NT-05 | Đặt hai phiên liền nhau. Kéo phiên sau vào giữa phiên trước rồi xác nhận. Thử lại bằng cách kéo phiên ra sau hạn nộp. | Mỗi lượt có thông báo tương ứng và lịch hợp lệ trước đó vẫn còn |
+
+### Phiếu ghi kết quả chạy thử
+
+- **Mã ca và lần chạy** ghi mã NT, phiên bản demo hoặc mã commit, ngày và người chạy.
+- **Đầu vào** lưu bộ dữ liệu giả lập và cách thiết lập phản hồi AI.
+- **Kết quả thực tế** ghi thời gian từng phiên, trạng thái nhiệm vụ hoặc nội dung lỗi nhìn thấy.
+- **Kết luận** ghi đạt, chưa đạt hoặc chưa chạy. Với ca chưa đạt, lưu các bước để người sửa có thể chạy lại.
+
+Nhóm dùng kết quả thực tế trong báo cáo. Các giá trị ở bảng trên là điều kiện thử và kết quả dự kiến.

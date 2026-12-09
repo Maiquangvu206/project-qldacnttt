@@ -48,3 +48,35 @@
 | 1.2.3 | Kết quả 1.2.1–1.2.2 | Xác nhận lịch, lưu trạng thái hoàn thành và xếp lại phần còn lại. |
 | 1.3.1 | Bản demo và tiêu chí nghiệm thu | Mỗi kịch bản có dữ liệu thử, kết quả mong đợi, kết quả thực tế và trạng thái đạt hoặc chưa đạt. |
 | 1.3.2 | Kết quả 1.3.1 | Thành viên khác có thể chạy lại demo và đối chiếu kết quả với báo cáo. |
+
+## Hồ sơ bàn giao của từng gói
+
+| Mã WBS | Bằng chứng cần bàn giao | Điểm người nhận cần đối chiếu |
+| --- | --- | --- |
+| 1.1.1 | Tệp 01, ví dụ lịch trước và sau khi đổi giờ, mốc SMART | Các mốc có minh chứng và dùng bộ ca trong tệp 02 |
+| 1.1.2 | Tệp 02, quy tắc dữ liệu và hướng dẫn chạy NT-01 đến NT-05 | Mỗi chức năng demo có thao tác hoặc tiêu chí tương ứng để kiểm tra |
+| 1.1.3 | Cây, từ điển WBS và danh sách phụ thuộc | Mã gói xuất hiện thống nhất trong tất cả các bảng |
+| 1.1.4 | Ma trận RACI và danh sách bàn giao theo người | Mỗi gói có đúng một A, ít nhất một R và có người nhận đầu ra |
+| 1.1.5 | Mẫu phiếu thay đổi và ví dụ đã điền | Phiếu ghi phạm vi bị ảnh hưởng, quyết định và điều kiện đóng |
+| 1.2.1 | Màn hình nhập dữ liệu, bộ dữ liệu đúng và các tình huống nhập sai | Hạn, ưu tiên và giờ rảnh chuyển được sang phần xếp lịch |
+| 1.2.2 | Phản hồi AI mẫu, lịch dự kiến và danh sách việc chưa xếp | Chạy được các tình huống đủ giờ, thiếu giờ và lỗi AI |
+| 1.2.3 | Lịch đã xác nhận, trạng thái việc và lịch sau khi đổi hạn | Việc đã xong giữ nguyên, lịch mới chỉ áp dụng cho phần còn lại |
+| 1.3.1 | Phiếu kết quả của cả năm mã NT và minh chứng theo từng lần chạy | Ca chưa đạt có bước tái hiện, ca chưa chạy có trạng thái rõ ràng |
+| 1.3.2 | Báo cáo tổng kết, dữ liệu minh họa và hướng dẫn chạy | Một thành viên khác mở được demo và chạy lại một ca theo hướng dẫn |
+
+## Thứ tự triển khai và các mốc kiểm tra
+
+1. **Chốt tài liệu TASK01.** Quang và Tiên so mục tiêu với phạm vi. Vy và Hiếu đối chiếu cây WBS với RACI. Huyền hoàn thiện cách ghi và duyệt yêu cầu thay đổi.
+2. **Đến cuối tuần 2.** Hoàn thành màn hình nhập dữ liệu ở 1.2.1. Gói 1.2.2 có thể chuẩn bị phản hồi AI mẫu và thử quy tắc riêng trong khi chờ dữ liệu từ giao diện.
+3. **Đến cuối tuần 3.** Nối màn hình nhập với tạo lịch, chỉnh lịch và theo dõi tiến độ. Trước khi bàn giao cho người kiểm thử, chạy thử cả tình huống có đủ giờ và tình huống mất giờ rảnh.
+4. **Đến cuối tuần 4.** Chạy năm ca nghiệm thu, sửa lỗi ảnh hưởng đến tiêu chí và chạy lại ca liên quan. Dùng phiếu kết quả để viết báo cáo tổng kết.
+
+### Phụ thuộc cần theo dõi
+
+- Nếu gói 1.2.1 đổi trường dữ liệu, người làm gói 1.2.2 cần nhận cấu trúc cập nhật trước khi tích hợp. Người kiểm thử sửa bộ dữ liệu mẫu theo cấu trúc đã chốt.
+- Nếu dịch vụ AI chưa dùng được, nhóm vẫn có thể dùng phản hồi mô phỏng để kiểm thử luồng. Khi có dịch vụ thật, ghi loại phản hồi đã dùng cho từng lần chạy.
+- Nếu gói 1.3.1 còn ca chưa chạy, báo cáo gói 1.3.2 ghi rõ ca đó và phần cần xác minh. Kết quả mong đợi chỉ dùng để đối chiếu.
+
+### Ví dụ bàn giao từ 1.2.2 sang 1.2.3
+
+Tiên bàn giao lịch mẫu có mã nhiệm vụ, thời điểm bắt đầu và kết thúc, cùng danh sách việc chưa xếp. Vy dùng lịch đó để thử lưu kế hoạch, đánh dấu một nhiệm vụ đã xong và xếp lại phần còn lại. Nếu lịch mới làm thay đổi việc đã hoàn thành, hai người ghi lại đầu vào đã dùng và xác định lỗi xảy ra ở dữ liệu hay bước cập nhật tiến độ.
