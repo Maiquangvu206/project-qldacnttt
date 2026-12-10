@@ -1,7 +1,9 @@
-# Tuyên bố phạm vi dự án
+# Tuyên bố phạm vi web demo
 
 **Người phụ trách** Đỗ Minh Tiên  
-**Trạng thái** Dự thảo để nhóm xác nhận
+**Hình thức demo đã chốt** Web app chạy trên trình duyệt
+
+Bản demo phục vụ sinh viên lập kế hoạch học tập cá nhân. Sinh viên mở web, nhập mục tiêu, hạn hoàn thành và giờ rảnh, sau đó xem, chỉnh và xác nhận lịch do ứng dụng đề xuất. Phần việc WBS 1.1.2 hoàn tất khi tuyên bố phạm vi và năm ca nghiệm thu được rà soát trong chính tệp này.
 
 ## Trong phạm vi
 
@@ -13,6 +15,7 @@
 
 ## Ngoài phạm vi
 
+- Phát triển ứng dụng cài đặt riêng cho Android, iOS hoặc máy tính.
 - Đồng bộ với hệ thống quản lý học tập hoặc lịch bên ngoài.
 - Chấm điểm, đánh giá năng lực hoặc làm bài thay sinh viên.
 - Huấn luyện mô hình AI riêng hoặc triển khai trên quy mô toàn trường.
@@ -27,7 +30,7 @@
 ## Sản phẩm bàn giao và tiêu chí nghiệm thu
 
 - **Hồ sơ TASK01:** Đủ phần tổng quan và mục tiêu, tuyên bố phạm vi, WBS ba cấp và từ điển, RACI và quy trình thay đổi. Mọi gói công việc trong WBS có đúng một người chịu trách nhiệm cuối cùng trong RACI.
-- **Bản demo:** Có thể nhập dữ liệu, nhận đề xuất, chỉnh và xác nhận lịch, cập nhật tiến độ và lập lại lịch. Các phiên học nằm trong giờ rảnh, không trùng nhau và không vượt hạn. Nhiệm vụ chưa xếp được và lỗi AI có thông báo tương ứng.
+- **Bản web demo:** Mở được trong trình duyệt và chạy được luồng nhập dữ liệu, nhận đề xuất, chỉnh và xác nhận lịch, cập nhật tiến độ và lập lại lịch. Các phiên học nằm trong giờ rảnh, không trùng nhau và không vượt hạn. Nhiệm vụ chưa xếp được và lỗi AI có thông báo tương ứng.
 - **Kịch bản và kết quả kiểm thử:** Ghi dữ liệu đầu vào, kết quả mong đợi và kết quả thực tế cho cả năm tình huống NT-01 đến NT-05 bên dưới.
 - **Báo cáo tổng kết:** Ghi nhận phạm vi thực hiện, kết quả kiểm thử, hạn chế của bản demo và cách tái hiện luồng minh họa.
 
@@ -45,7 +48,7 @@
 
 - **Giả định:** Dữ liệu kiểm thử là dữ liệu giả lập. Sinh viên nhập mục tiêu và thời gian rảnh. Nhóm có quyền sử dụng dịch vụ AI phù hợp hoặc có thể dùng phản hồi mô phỏng để kiểm thử luồng.
 - **Thời gian và nhân lực:** Năm thành viên hiện có đảm nhiệm công việc trong lịch học phần. Mốc bốn tuần là đề xuất, tính từ khi nhóm chốt phạm vi.
-- **Công nghệ:** Nhóm sẽ chọn nền tảng và dịch vụ AI sau khi thử. Trước khi hiện lịch, ứng dụng kiểm tra đề xuất theo các quy tắc xếp lịch ở trên.
+- **Công nghệ:** Nhóm đã chọn hình thức web app. Framework và dịch vụ AI sẽ được chọn sau khi thử tích hợp. Trước khi hiện lịch, ứng dụng kiểm tra đề xuất theo các quy tắc xếp lịch ở trên.
 
 ## Dữ liệu và điều kiện đầu vào
 
