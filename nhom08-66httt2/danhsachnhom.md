@@ -11,13 +11,13 @@
 
 ## 2. Danh Sách Thành Viên
 
-| STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
+| STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ lệ đóng góp dự kiến | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Vũ Mai Quang | 2451160817 | 66HTTT2 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | Chờ xác nhận | maiquangvu2006@gmail.com |
-| 2 | Lê Thị Thu Huyền | 2451160793 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | Chờ xác nhận | lethithuhuyen07072006@gmail.com |
-| 3 | Đỗ Minh Tiên | 2451160837 | 66HTTT2 | Thành viên (Tech Lead/QA) | Thiết kế kiến trúc, phát triển mã nguồn và tích hợp hệ thống | Chờ xác nhận | td985851@gmail.com |
-| 4 | Đỗ Minh Hiếu | 2451160775 | 66HTTT2 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | Chờ xác nhận |  dominhhieua8@gmail.com |
-| 5 | Phan Hoàng Lê Vy | 2451160854 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | Chờ xác nhận | phanhoanglevy6811@gmail.com |
+| 1 | Vũ Mai Quang | 2451160817 | 66HTTT2 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 17,65% | maiquangvu2006@gmail.com |
+| 2 | Lê Thị Thu Huyền | 2451160793 | 66HTTT2 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 16,47% | lethithuhuyen07072006@gmail.com |
+| 3 | Đỗ Minh Tiên | 2451160837 | 66HTTT2 | Thành viên (Tech Lead/QA) | Thiết kế kiến trúc, phát triển mã nguồn và tích hợp hệ thống | 27,06% | td985851@gmail.com |
+| 4 | Đỗ Minh Hiếu | 2451160775 | 66HTTT2 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 18,82% |  dominhhieua8@gmail.com |
+| 5 | Phan Hoàng Lê Vy | 2451160854 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | 20,00% | phanhoanglevy6811@gmail.com |
 ---
 
 ## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)

@@ -1,14 +1,11 @@
 # Bảng ánh xạ WBS sang GitHub Issues
 
-<!-- GHI CHÚ TẠM TH02 — TỆP 02 DÙNG CHUNG
-Vy đưa bản đầu lên nhánh nhóm và rà các dòng #3, #8, #9, #10.
-Quang cập nhật dòng #1. Tiên cập nhật #2, #7. Hiếu cập nhật #4, #6. Huyền cập nhật #5.
-Mỗi bạn lấy bản mới nhất trước khi sửa, đối chiếu các dòng mình phụ trách với issue thật, rồi tự commit phần vừa cập nhật.
-Gợi ý cho Vy: docs(nhom08-66httt2): [task02] lap ma tran truy vet WBS va doi chieu tien do
-Gợi ý cho Tiên: docs(nhom08-66httt2): [task02] cap nhat nghiem thu va phu thuoc (Refs #2, Refs #7)
--->
+Bảng này nối **10 gói WBS cấp 3** với issue #1–#10 của bản web demo. Dùng [WBS TASK01](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md) để kiểm tra mã gói và [RACI](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md) để kiểm tra người thực hiện.
 
-Bảng đối chiếu đủ 10 gói cấp 3 từ [WBS TASK01](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md). Link, assignee, milestone và trạng thái mở được kiểm tra trên kho Fork. Start Date, Target Date và trạng thái Todo lấy từ ảnh Table tại thời điểm chụp. Estimate dùng số sơ bộ của TASK02 vì ảnh chưa thấy giá trị trên Project. Cột Depends on là nội dung cần bổ sung vào mô tả khi rà từng issue.
+- **Issue, assignee và milestone** lấy từ kho Fork. **Start Date, Target Date và Status** ghi theo [ảnh Table đã lưu](./images/table_view.png).
+- **Estimate** là giờ công sơ bộ của TASK02. Ảnh Table chưa hiển thị trọn cột này. **Depends on** là quan hệ theo kế hoạch, cần đối chiếu với mô tả issue.
+
+## Ma trận truy vết
 
 | Mã WBS | Gói công việc | Issue | Milestone | R (GitHub) | Estimate (giờ) | Start Date | Target Date | Depends on | Status trong ảnh |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23,93 +20,74 @@ Bảng đối chiếu đủ 10 gói cấp 3 từ [WBS TASK01](../01-pham-vi-du-a
 | 1.3.1 | Chạy nghiệm thu NT-01 đến NT-05 | [#9](https://github.com/Maiquangvu206/project-qldacnttt/issues/9) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 12 | 21/12/2026 | 25/12/2026 | #6, #7, #8 | Todo |
 | 1.3.2 | Tổng hợp báo cáo và hướng dẫn chạy demo | [#10](https://github.com/Maiquangvu206/project-qldacnttt/issues/10) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 8 | 22/12/2026 | 27/12/2026 | #9 | Todo |
 
-### Đối chiếu đầu ra các gói do Vy phụ trách
+Tổng thời lượng sơ bộ là **85 giờ công**. Giai đoạn 1.1 có **5 issue / 19 giờ**, giai đoạn 1.2 có **3 issue / 46 giờ**, giai đoạn 1.3 có **2 issue / 20 giờ**.
 
-- [#3](https://github.com/Maiquangvu206/project-qldacnttt/issues/3) bàn giao cây WBS ba cấp và từ điển 10 gói. Hiếu dùng cùng bộ mã để lập và rà RACI.
-- [#8](https://github.com/Maiquangvu206/project-qldacnttt/issues/8) bàn giao lịch trước và sau khi đổi hạn hoặc giờ rảnh. Khi lập lại lịch, giữ nguyên trạng thái của việc đã hoàn thành.
-- [#9](https://github.com/Maiquangvu206/project-qldacnttt/issues/9) bàn giao kết quả NT-01 đến NT-05. Ca chưa đạt cần có dữ liệu đầu vào, thao tác và kết quả để người khác chạy lại.
-- [#10](https://github.com/Maiquangvu206/project-qldacnttt/issues/10) có thể soạn khung báo cáo khi #9 đang chạy. Chỉ chốt kết quả sau khi có phiếu nghiệm thu.
-- Hạn #8 cần khớp milestone 1.2 trong bản chốt. Ghi ngày đã xác nhận vào đúng dòng #8 nếu khác bản chụp.
+## Bàn giao giữa các gói do Vy phụ trách
 
-Các quan hệ #6 → #7 → #8 cho phép làm trước phần mẫu. Tích hợp thật cần đầu ra gói trước. #10 có thể chuẩn bị khung báo cáo trước #9, rồi chốt số liệu sau nghiệm thu.
+- [#3](https://github.com/Maiquangvu206/project-qldacnttt/issues/3) giao cho Hiếu cây WBS ba cấp và từ điển 10 gói. Hiếu dùng danh sách mã cấp 3 để lập và rà ma trận ở #4.
+- [#8](https://github.com/Maiquangvu206/project-qldacnttt/issues/8) nhận lịch đề xuất từ #7. Khi bàn giao cho #9, lưu một lịch trước và sau khi thay đổi hạn hoặc giờ rảnh, kèm trạng thái nhiệm vụ để kiểm tra ca NT-03.
+- [#9](https://github.com/Maiquangvu206/project-qldacnttt/issues/9) dùng bản demo đã nối luồng và bộ ca NT-01 đến NT-05. Mỗi phiếu ghi phiên bản demo, dữ liệu đầu vào, kết quả thực tế và trạng thái. Hiếu cần đủ dữ liệu để kiểm lại ca chưa đạt.
+- [#10](https://github.com/Maiquangvu206/project-qldacnttt/issues/10) có thể soạn khung báo cáo khi #9 đang chạy. Khi chốt báo cáo, dùng kết quả thực tế của #9 và kèm hướng dẫn để người khác chạy lại ít nhất một ca.
 
-## Tiêu chí nghiệm thu để bổ sung vào từng issue
+## Tiêu chí nghiệm thu theo issue
 
-Khi kiểm tra kho Fork, các mô tả #1–#10 chưa có checklist dạng ô đánh dấu. Dán các tiêu chí dưới đây vào đúng issue và chỉ đánh dấu sau khi người rà xác nhận.
+Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra. Các ô dưới đây ghi điều kiện cần kiểm. Kết quả đạt cần có minh chứng riêng.
 
 ### Issue #1
 
-<!-- Quang — Rà hai tiêu chí ở mục này và cập nhật dòng #1 trong bảng truy vết sau khi sửa issue thật. -->
+**Đối chiếu đầu ra #1.** Tệp tổng quan của TASK01 trình bày tình huống sinh viên mất một buổi học và cách bản web demo đề xuất lịch mới. Ba mốc SMART từ tuần 2 đến tuần 4 là đầu vào để #2 xác định chức năng và năm ca nghiệm thu.
 
 - [ ] Tệp 01 có bối cảnh, tình huống sinh viên mất giờ rảnh và các bên liên quan.
 - [ ] Mục tiêu SMART nêu mốc tuần 2–4 và cách đo.
 
 ### Issue #2
 
-<!-- Tiên — Rà hai tiêu chí ở mục này và cập nhật dòng #2 trong bảng truy vết sau khi sửa issue thật. -->
-
 - [ ] Tệp 02 phân định rõ phạm vi của web demo và phần loại trừ.
 - [ ] Năm ca NT-01–NT-05 có đầu vào, thao tác và kết quả mong đợi.
 
 ### Issue #3
 
-<!-- Vy — Rà hai tiêu chí ở mục này và cập nhật dòng #3 trong bảng truy vết sau khi sửa issue thật. -->
-
-- [ ] Cây có đủ ba cấp và đúng 10 mã cấp 3.
-- [ ] Từ điển nêu đầu ra và điều kiện hoàn tất của từng gói.
+- [ ] Cây có đủ ba cấp và 10 mã cấp 3 khớp với bảng truy vết.
+- [ ] Từ điển có đầu ra và điều kiện hoàn tất của từng gói để Hiếu dùng khi lập RACI.
 
 ### Issue #4
-
-<!-- Hiếu — Rà hai tiêu chí ở mục này và cập nhật dòng #4 trong bảng truy vết sau khi sửa issue thật. -->
 
 - [ ] Mỗi gói có đúng một A và ít nhất một R.
 - [ ] Người thực hiện khớp danh sách và các mã WBS.
 
 ### Issue #5
 
-<!-- Huyền — Rà hai tiêu chí ở mục này và cập nhật dòng #5 trong bảng truy vết sau khi sửa issue thật. -->
-
 - [ ] Tệp 05 có quy trình, mẫu phiếu và ví dụ CR-01.
 - [ ] Ví dụ ghi rõ mã WBS chịu tác động, lý do hoãn và điều kiện xem lại.
 
 ### Issue #6
-
-<!-- Hiếu — Rà hai tiêu chí ở mục này và cập nhật dòng #6 trong bảng truy vết sau khi sửa issue thật. -->
 
 - [ ] Form nhận được mục tiêu, hạn, ưu tiên và khung giờ rảnh.
 - [ ] Thiếu hạn hoặc giờ sai có thông báo và dữ liệu hợp lệ được giữ.
 
 ### Issue #7
 
-<!-- Tiên — Rà hai tiêu chí ở mục này và cập nhật dòng #7 trong bảng truy vết sau khi sửa issue thật. -->
-
 - [ ] Các phiên nằm trong giờ rảnh, không trùng và không vượt hạn.
 - [ ] Thiếu giờ hoặc lỗi AI có thông báo và giữ dữ liệu để thử lại.
 
 ### Issue #8
 
-<!-- Vy — Rà hai tiêu chí ở mục này và cập nhật dòng #8 trong bảng truy vết sau khi sửa issue thật. -->
-
-- [ ] Lập lại lịch giữ trạng thái của việc đã hoàn thành.
-- [ ] Lịch mới dùng hạn và giờ rảnh mới, báo việc chưa xếp được.
+- [ ] Chạy NT-03 với một việc đã hoàn thành và một việc còn lại. Sau khi đổi hạn và lập lại lịch, trạng thái việc đã xong vẫn giữ nguyên.
+- [ ] Lịch mới tuân theo hạn và giờ rảnh cập nhật. Nếu giờ rảnh thiếu, danh sách hiển thị việc chưa xếp được.
 
 ### Issue #9
 
-<!-- Vy — Rà hai tiêu chí ở mục này và cập nhật dòng #9 trong bảng truy vết sau khi sửa issue thật. -->
-
-- [ ] Có kết quả thực tế và minh chứng cho cả năm ca NT-01–NT-05.
-- [ ] Ca chưa đạt có dữ liệu và bước tái hiện để chạy lại.
+- [ ] Mỗi ca NT-01–NT-05 có mã phiên bản, dữ liệu đầu vào, kết quả mong đợi và kết quả thực tế.
+- [ ] Mỗi ca chưa đạt ghi bước tái hiện để Hiếu hoặc thành viên khác chạy lại được.
 
 ### Issue #10
-
-<!-- Vy — Rà hai tiêu chí ở mục này và cập nhật dòng #10 trong bảng truy vết sau khi sửa issue thật. -->
 
 - [ ] Báo cáo khớp phiếu nghiệm thu và ghi rõ ca chưa đạt hoặc chưa chạy.
 - [ ] Thành viên khác có thể mở demo và chạy lại ít nhất một ca.
 
-## Chi tiết để hoàn thiện mô tả của 10 issue
+## Đầu ra, nhãn đề xuất và người xác nhận
 
-Dùng nội dung dưới đây cùng hai ô nghiệm thu ở trên. Khi sửa trên GitHub, giữ số issue gốc và đổi tiền tố tiêu đề sang dạng WBS có dấu gạch ngang. Nhãn bên dưới là đề xuất để đưa về bộ nhãn chuẩn của đề.
+Người xác nhận lấy theo vai trò A trong RACI. Các nhãn là đề xuất theo bộ nhãn TH02.
 
 | Issue | Việc thực hiện và đầu ra cần ghi | Nhãn đề xuất | Người xác nhận |
 | --- | --- | --- | --- |
@@ -129,7 +107,11 @@ Dùng nội dung dưới đây cùng hai ô nghiệm thu ở trên. Khi sửa tr
 - #7 bắt đầu trước hạn #6. Tiên có thể chuẩn bị phản hồi mô phỏng trong lúc Hiếu làm giao diện. Khi #6 bàn giao cấu trúc dữ liệu và ba mẫu nhập, mới xác nhận phần tích hợp.
 - #8 bắt đầu trước hạn #7. Vy có thể làm phần lưu trạng thái bằng lịch mẫu. Khi #7 giao lịch hợp lệ và danh sách việc chưa xếp, Vy kiểm lại kết quả đổi thời gian.
 - #9 cần đầu ra của #6–#8 trước khi nghiệm thu. #10 có thể chuẩn bị khung báo cáo song song, nhưng chỉ ghi kết luận đạt hay chưa đạt sau khi có minh chứng từ #9.
-- Nếu đổi hạn #8 để khớp milestone 1.2 hoặc đổi hạn milestone, cập nhật cả Project và bảng này sau khi nhóm đồng ý.
+
+## Điểm cần chốt trong bản nộp
+
+- **Hạn #8:** Ảnh Table ghi 20/12/2026. Milestone 1.2 ở lần đối chiếu ghi 19/12/2026. Giữ hai mốc theo nguồn tương ứng đến khi nhóm có minh chứng về mốc đã chốt.
+- **Estimate và trạng thái:** Dùng ảnh Table mới nhất để đối chiếu trước khi chốt. Trạng thái Todo ở bảng trên phản ánh thời điểm chụp.
 
 ### Cách ghi minh chứng trong issue
 
