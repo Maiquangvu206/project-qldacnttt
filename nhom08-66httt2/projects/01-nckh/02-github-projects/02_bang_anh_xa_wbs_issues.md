@@ -54,6 +54,8 @@ Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra
 
 ### Issue #4
 
+**Đối chiếu #4.** So các mã WBS cấp 3 với ma trận RACI và assignee trên Project. Mỗi gói có đúng một người chịu trách nhiệm cuối cùng.
+
 - [ ] Mỗi gói có đúng một A và ít nhất một R.
 - [ ] Người thực hiện khớp danh sách và các mã WBS.
 
@@ -63,6 +65,8 @@ Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra
 - [ ] Ví dụ ghi rõ mã WBS chịu tác động, lý do hoãn và điều kiện xem lại.
 
 ### Issue #6
+
+**Đối chiếu #6.** Bàn giao cho #7 ba mẫu nhập: hợp lệ, thiếu hạn và khung giờ sai. Chỉ chuyển dữ liệu hợp lệ sang bộ xếp lịch.
 
 - [ ] Form nhận được mục tiêu, hạn, ưu tiên và khung giờ rảnh.
 - [ ] Thiếu hạn hoặc giờ sai có thông báo và dữ liệu hợp lệ được giữ.
