@@ -42,6 +42,8 @@ Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra
 
 ### Issue #2
 
+**Đối chiếu đầu ra #2.** Phạm vi đã chốt là bản web demo chạy trên trình duyệt. Năm ca NT-01 đến NT-05 lần lượt kiểm đủ giờ, thiếu giờ, đổi hạn, lỗi AI và chỉnh lịch sai. Mỗi ca có đầu vào, thao tác và kết quả mong đợi. Đồng bộ lịch bên ngoài để ngoài phạm vi demo.
+
 - [ ] Tệp 02 phân định rõ phạm vi của web demo và phần loại trừ.
 - [ ] Năm ca NT-01–NT-05 có đầu vào, thao tác và kết quả mong đợi.
 
@@ -66,6 +68,8 @@ Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra
 - [ ] Thiếu hạn hoặc giờ sai có thông báo và dữ liệu hợp lệ được giữ.
 
 ### Issue #7
+
+**Bàn giao từ #7 sang #8.** Đầu ra gồm danh sách phiên học và những việc chưa có chỗ trước hạn. Dùng dữ liệu hợp lệ từ #6 khi nối luồng thật. Khi AI lỗi, giữ dữ liệu đã nhập để sinh viên thử lại hoặc nhập nhiệm vụ thủ công.
 
 - [ ] Các phiên nằm trong giờ rảnh, không trùng và không vượt hạn.
 - [ ] Thiếu giờ hoặc lỗi AI có thông báo và giữ dữ liệu để thử lại.
