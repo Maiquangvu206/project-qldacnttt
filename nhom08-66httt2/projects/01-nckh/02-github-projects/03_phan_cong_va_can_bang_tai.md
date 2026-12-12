@@ -88,6 +88,15 @@ Bảng trên là cách thực hiện. Sau mỗi lượt, ghi ngày thao tác, ng
 
 ## Ghi nhận CR-01 sau khi có issue thật
 
+### Kết quả xử lý CR-01
+
+- **Issue:** Chưa có minh chứng trong hồ sơ (chưa xác minh số và URL thật của CR-01 trên GitHub)
+- **Yêu cầu mô phỏng:** Đọc giờ bận trên Google Calendar để gợi ý giờ rảnh.
+- **Tác động:** #6 phải sửa luồng nhập và xử lý quyền, #7 phải rà dữ liệu xếp lịch, #9 phải bổ sung ca cấp và từ chối quyền.
+- **Quyết định ghi nhận:** Chưa có minh chứng trong hồ sơ (chưa xác minh quyết định thật của Quang và lý do)
+- **Minh chứng:** Chưa có minh chứng trong hồ sơ (chưa xác minh link bình luận và trạng thái cuối của CR-01)
+- **Ảnh lưu trong hồ sơ:** Chưa có minh chứng trong hồ sơ (chưa có ảnh `images/issue_review_sample.png` hoặc ảnh CR-01)
+
 <!-- Hiếu — Điền số issue, link quyết định của Quang và trạng thái đóng. -->
 
 1. Hiếu tạo issue mang tiền tố [CR-01], ghi việc đọc lịch để gợi ý giờ rảnh, gắn nhãn type:change-request và nêu rõ đây là tình huống mô phỏng.

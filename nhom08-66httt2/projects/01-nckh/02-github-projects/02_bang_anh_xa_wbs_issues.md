@@ -61,6 +61,8 @@ Mỗi issue có hai tiêu chí để người rà đối chiếu với đầu ra
 
 ### Issue #5
 
+**Đối chiếu đầu ra #5.** Phiếu thay đổi ghi nguồn phát sinh, gói WBS chịu tác động, phương án xử lý và người quyết định. Ví dụ CR-01 dùng để rà quy trình hoãn yêu cầu khỏi bản demo.
+
 - [ ] Tệp 05 có quy trình, mẫu phiếu và ví dụ CR-01.
 - [ ] Ví dụ ghi rõ mã WBS chịu tác động, lý do hoãn và điều kiện xem lại.
 
