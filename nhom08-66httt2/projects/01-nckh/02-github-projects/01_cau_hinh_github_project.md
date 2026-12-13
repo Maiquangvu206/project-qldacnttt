@@ -2,11 +2,9 @@
 
 **Nhóm** nhom08-66httt2  
 **Repo** [Kho Fork](https://github.com/Maiquangvu206/project-qldacnttt) và [tab Issues](https://github.com/Maiquangvu206/project-qldacnttt/issues)  
-**Project trong ảnh** nhom08-66httt2, thuộc Maiquangvu206  
-**URL trực tiếp của Project** [Project nhóm 08](https://github.com/users/Maiquangvu206/projects/5). Ảnh Table cũ có biểu tượng khóa, còn ảnh Board mới hơn có biểu tượng quả địa cầu. Hồ sơ chưa có kết quả kiểm tra link khi đăng xuất.  
-**Tên theo đề** [QLDACNTT] nhom08-66httt2 - Ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
+**Project:** [QLDACNTT] nhom08-66httt2 - Ứng dụng hỗ trợ lập kế hoạch học tập cá nhân hóa cho sinh viên bằng AI
 
-Khi rà hồ sơ, kiểm tra người chấm mở được URL Project khi đăng xuất và đối chiếu quyền Write của 5 thành viên. Biểu tượng quả địa cầu trên ảnh Board là minh chứng giao diện tại thời điểm chụp.
+[Project nhóm 08](https://github.com/users/Maiquangvu206/projects/5) ở chế độ Public. Maiquangvu206 là chủ Project. Bốn tài khoản DoMinhTien21, hieuhayho1204, huyenthule và phanhoanglevy có quyền Write.
 
 ## Milestones đã đối chiếu trên kho Fork
 
@@ -23,18 +21,18 @@ Hạn milestone 1.2 đang sớm hơn Target Date của #8 trong ảnh một ngà
 - **Loại công việc theo đề:** `type:research`, `type:docs`, `type:design`, `type:dev`, `type:test`, `type:change-request`.
 - **Ưu tiên theo đề:** `priority:high`, `priority:medium`, `priority:low`.
 - **Kiểm soát trạng thái và phạm vi:** `blocked`, `out-of-scope`.
-- **Labels đang thấy trên 10 issue:** `documentation`, `enhancement`, `testing`. Nhóm cần tạo hoặc kiểm tra bộ nhãn chuẩn rồi gán loại công việc và ưu tiên cho từng issue.
+- Nhóm giữ các nhãn gốc và bổ sung nhãn loại công việc cùng mức ưu tiên cho cả 10 gói WBS.
 - **Phase** kiểu Single select, gồm 1.1, 1.2 và 1.3. **Priority** kiểu Single select, gồm High, Medium và Low. **Estimate** kiểu Number, đơn vị giờ công. **Start Date** và **Target Date** kiểu Date.
 
-## Ba khung nhìn cần có
+## Ba khung nhìn của nhóm
 
-1. **Table:** Hiện Title, Assignees, Status, Milestone, Labels, Priority, Estimate, Start Date và Target Date. Group by Milestone hoặc Phase.
+1. **Table:** Hiện Title, Assignees, Status, Milestone, Labels, Priority, Estimate, Start Date và Target Date. Nhóm theo Milestone.
 2. **Board:** Group by Status. Có bốn cột Todo, In Progress, In Review và Done.
 3. **Roadmap:** Dùng Start Date và Target Date làm hai mốc cho mỗi issue. Kiểm tra khoảng thời gian của #8 sau khi xử lý lệch hạn ở trên.
 
 ## Mẫu Issue
 
-Tiêu đề theo đề có dạng `[WBS-x.y.z] Tên gói công việc`, ví dụ `[WBS-1.2.2] Tích hợp gợi ý AI và xếp phiên học`. Đổi tiêu đề trên issue hiện có để giữ nguyên số issue. Mỗi issue dùng mẫu sau.
+Tiêu đề theo đề có dạng `[WBS-x.y.z] Tên gói công việc`, ví dụ `[WBS-1.2.2] Tích hợp gợi ý AI và xếp phiên học`. Mỗi issue dùng mẫu sau.
 
 ```markdown
 ## Mã WBS
@@ -54,33 +52,25 @@ Depends on #2, #6
 - [ ] Khi thiếu giờ hoặc AI lỗi, có thông báo và dữ liệu đã nhập vẫn còn.
 ```
 
-## Ảnh minh chứng
+## Ảnh minh chứng ngày 13/12/2026
 
-![Ảnh Table hiện có, thấy 10 issue cùng assignee, trạng thái và ngày](./images/table_view.png)
+[Table](https://github.com/users/Maiquangvu206/projects/5/views/1) hiển thị 10 gói WBS theo ba mốc và một yêu cầu thay đổi ngoài phạm vi. [Mốc 1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) có 5 Issue hoàn tất và không còn Issue mở.
 
-Ảnh Table chưa thấy trọn cột Estimate và Milestone.
+![Table theo Milestone, có Estimate, Priority, Phase và hai trường ngày](./images/table_view.png)
 
-![Board hiện có với 10 issue ở Todo và ba cột trạng thái](./images/board_view.png)
+[Board](https://github.com/users/Maiquangvu206/projects/5/views/2) có 5 gói ở Todo và 5 gói ở Done. Thẻ thứ sáu ở Done là CR-01 đã đóng với lý do Not planned. Nhóm không tính thẻ này vào số gói đã thực hiện.
 
-Board đã có Todo, In Progress và Done. Cần thêm In Review và chụp lại sau khi cấu hình.
+![Board với Todo, In Progress, In Review và Done](./images/board_view.png)
 
-![Roadmap hiện có với danh sách 10 issue và trục thời gian](./images/roadmap_view.png)
+[Roadmap](https://github.com/users/Maiquangvu206/projects/5/views/6) dùng Start Date và Target Date. Mười thanh tiến độ trải từ 30/11 đến 27/12/2026. CR-01 không có lịch triển khai.
 
-Roadmap đã hiện danh sách issue và trục thời gian. Cần kiểm tra cấu hình Start Date và Target Date, rồi chụp lại khi các thanh tiến độ hiển thị rõ.
+![Roadmap của 10 gói WBS](./images/roadmap_view.png)
 
 ### Kết quả xử lý yêu cầu thay đổi CR-01
 
 [Issue #11](https://github.com/Maiquangvu206/project-qldacnttt/issues/11) đề nghị đồng bộ Google Calendar. Theo [quyết định của nhóm trưởng](https://github.com/Maiquangvu206/project-qldacnttt/issues/11#issuecomment-7648744946), nhóm giữ cách nhập giờ rảnh thủ công cho bản demo. Nhóm đã gắn nhãn `type:change-request` và `out-of-scope`, sau đó đóng Issue với lý do `not_planned`. Nhóm chỉ xem xét lại sau khi chạy đủ NT-01 đến NT-05 và kiểm thử quyền truy cập lịch.
 
 ![Issue 11, quyết định hoãn, hai nhãn và trạng thái Not planned](./images/issue_review_sample.png)
-
-## Cấu hình và kiểm tra trước khi chụp minh chứng
-
-1. **Kho và quyền.** Quang kiểm tra tab Issues mở được trên kho Fork và Project đã liên kết đúng repo. Xác nhận đủ năm thành viên có quyền cập nhật. Thử mở URL Project khi đăng xuất để kiểm tra quyền của người chấm.
-2. **Table.** Hiện Title, Assignees, Status, Milestone, Labels, Priority, Estimate, Start Date và Target Date. Nhóm theo Milestone và để cả ba nhóm mở. Đối chiếu số thẻ theo nhóm là 5, 3, 2. Thu gọn cột tiêu đề hoặc dùng hai ảnh bổ sung nếu hàng cột không vừa màn hình. Ảnh chính cần thấy các trường dùng để chấm.
-3. **Board.** Hiện đủ Todo, In Progress, In Review và Done, kể cả cột trống. Chụp khi thấy trạng thái thực tế của #1 và #2. Giữ mã và số issue hiện rõ để đối chiếu với commit.
-4. **Roadmap.** Gắn trường Start Date và Target Date của các issue. Chọn khoảng nhìn bao quát 30/11–27/12/2026. Kiểm tra trực quan thanh #6, #7 và #8 trước khi lưu ảnh. Nếu vẫn chỉ thấy dấu cộng, kiểm tra view đang dùng đúng hai trường ngày trong Table.
-5. **Review hoặc CR.** Chọn một issue có checklist review và bình luận phê duyệt, hoặc CR-01 đã xử lý. Chụp sao cho thấy số issue, kết quả và thông tin tham chiếu. Lưu dưới tên issue_review_sample.png.
 
 ### Quy tắc dùng trường khi giao việc
 
@@ -95,4 +85,4 @@ Roadmap đã hiện danh sách issue và trục thời gian. Cần kiểm tra c�
 
 ### Nhánh và ghi nhận thay đổi cấu hình
 
-Lưu tài liệu trên nhánh nhom08-66httt2. Ghi một dòng cho mỗi thay đổi có ảnh hưởng đến việc chấm gồm ngày, người cập nhật, trường hoặc view đã sửa và ảnh chụp sau khi sửa. Ảnh trong hồ sơ là bản chụp tại một thời điểm, nên chỉ dùng để xác nhận những cột hoặc trạng thái đang nhìn thấy.
+Ngày 12/12/2026, tài khoản Maiquangvu206 cấu hình các trường, bốn trạng thái và ba khung nhìn. Ngày 13/12/2026, nhóm đối chiếu tiêu chí, đóng #1–#5 và ghi nhận quyết định hoãn #11 trên nhánh nhom08-66httt2.
