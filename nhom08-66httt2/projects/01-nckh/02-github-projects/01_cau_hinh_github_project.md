@@ -68,7 +68,11 @@ Board đã có Todo, In Progress và Done. Cần thêm In Review và chụp lạ
 
 Roadmap đã hiện danh sách issue và trục thời gian. Cần kiểm tra cấu hình Start Date và Target Date, rồi chụp lại khi các thanh tiến độ hiển thị rõ.
 
-Ảnh `images/issue_review_sample.png` còn chờ minh chứng review hoặc CR-01 thực tế. Mỗi ảnh cần dưới 2 MB.
+### Kết quả xử lý yêu cầu thay đổi CR-01
+
+[Issue #11](https://github.com/Maiquangvu206/project-qldacnttt/issues/11) đề nghị đồng bộ Google Calendar. Theo [quyết định của nhóm trưởng](https://github.com/Maiquangvu206/project-qldacnttt/issues/11#issuecomment-7648744946), nhóm giữ cách nhập giờ rảnh thủ công cho bản demo. Nhóm đã gắn nhãn `type:change-request` và `out-of-scope`, sau đó đóng Issue với lý do `not_planned`. Nhóm chỉ xem xét lại sau khi chạy đủ NT-01 đến NT-05 và kiểm thử quyền truy cập lịch.
+
+![Issue 11, quyết định hoãn, hai nhãn và trạng thái Not planned](./images/issue_review_sample.png)
 
 ## Cấu hình và kiểm tra trước khi chụp minh chứng
 
