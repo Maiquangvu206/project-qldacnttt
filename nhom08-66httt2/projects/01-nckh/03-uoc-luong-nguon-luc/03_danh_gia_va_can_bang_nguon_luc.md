@@ -68,7 +68,7 @@ Trước điều chỉnh quy toàn bộ E cho assignee trong ảnh. Sau điều 
 | Hiếu | 21,00 | 15 / 71,43% | 16 / 76,19% |
 | Vy | 24,00 | 36 / 150,00% | 17 / 70,83% |
 
-Chênh lệch cao nhất – thấp nhất toàn dự án giảm từ **133,33** xuống **12,50 điểm phần trăm**. Sau điều chỉnh không có ai vượt quỹ ở cấp giai đoạn hoặc toàn dự án theo giờ giả định. Tuần 2 và 3, phân bổ theo thứ tự Quang, Huyền, Tiên, Hiếu, Vy lần lượt là **3/3/7/5/4** và **4/4/7/4/5 giờ**. Hiếu ở tuần 2 và Tiên ở cả hai tuần vẫn cận biên. Dự phòng 12,75 giờ nằm ngoài phân công cơ sở. Khi dùng phải trừ vào giờ còn rảnh của người thực sự làm.
+Chênh lệch cao nhất – thấp nhất toàn dự án giảm từ **133,33** xuống **12,50 điểm phần trăm**. Sau điều chỉnh không có ai vượt quỹ ở cấp giai đoạn hoặc toàn dự án theo quỹ giờ đã xác nhận. Tuần 2 và 3, phân bổ theo thứ tự Quang, Huyền, Tiên, Hiếu, Vy lần lượt là **3/3/7/5/4** và **4/4/7/4/5 giờ**. Hiếu ở tuần 2 và Tiên ở cả hai tuần vẫn cận biên. Dự phòng 12,75 giờ nằm ngoài phân công cơ sở. Khi dùng phải trừ vào giờ còn rảnh của người thực sự làm.
 
 ## Khoảng trống kỹ năng và điều kiện giữ mốc
 
@@ -110,6 +110,4 @@ Mỗi ô ghi giờ được giao trên giờ hữu ích. Tuần 2 và tuần 3 c
 
 ## Nhật ký cập nhật Project
 
-Khi nhập số, kiểm đúng số issue, mã WBS, assignee và milestone. Điền Estimate theo E. Nếu số đang dùng bằng E, ghi nhận đã đối chiếu. Khi đổi ngày, ghi ngày trước, ngày sau, lý do và issue phụ thuộc. Chụp lại Table hiển thị đủ Estimate và các mốc sau khi hoàn tất.
-
-Mỗi lượt cập nhật lưu ngày, người nhập, người rà, liên kết Project và danh sách trường đã thay đổi. Việc chuẩn bị bảng này chưa xác nhận thay đổi trên GitHub.
+Ngày 12/12/2026, nhóm đối chiếu [Table](https://github.com/users/Maiquangvu206/projects/5/views/1) với bảng mốc trong tệp này. Estimate của #1 đến #10 lần lượt là 4, 5, 4, 3, 3, 12, 22, 12, 12 và 8 giờ. Nhóm giữ nguyên tổng 85 giờ, bổ sung Phase, Priority, Start Date và Target Date cho từng gói. [Roadmap](https://github.com/users/Maiquangvu206/projects/5/views/6) dùng hai trường ngày và hiển thị đủ 10 thanh tiến độ.

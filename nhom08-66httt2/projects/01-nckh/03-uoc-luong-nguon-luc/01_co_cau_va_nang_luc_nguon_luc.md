@@ -2,7 +2,7 @@
 
 **Nhóm** nhom08-66httt2  
 **Sản phẩm** Web app hỗ trợ lập kế hoạch học tập cá nhân hóa bằng AI  
-**Cơ sở lập** WBS/RACI TASK01 và ảnh Table của Project TASK02. Kế hoạch kéo dài từ 30/11 đến 27/12/2026. Số giờ, điểm kỹ năng và cấu hình bên dưới là giả định làm việc để nhóm xác nhận theo lịch học, lịch thi và thiết bị thực tế.
+**Cơ sở lập** WBS/RACI TASK01 và ảnh Table của Project TASK02. Kế hoạch kéo dài từ 30/11 đến 27/12/2026. Nhóm đã xác nhận quỹ giờ. Điểm kỹ năng và cấu hình thiết bị vẫn là dự kiến.
 
 ## RBS
 
@@ -13,7 +13,7 @@
 
 ## Quỹ giờ khả dụng
 
-Giờ rảnh là giả định sau khi trừ thời gian học, thi và lịch cá nhân. Nhóm dùng hệ số tập trung 0,75. Quỹ theo giai đoạn lần lượt bằng 1, 2 và 1 lần quỹ tuần.
+Cả 5 thành viên đã xác nhận giờ rảnh sau khi trừ thời gian học, thi và lịch cá nhân. Nhóm dùng hệ số tập trung 0,75. Quỹ theo giai đoạn lần lượt bằng 1, 2 và 1 lần quỹ tuần.
 
 | Thành viên | Vai trò chính | Giờ rảnh/tuần | Giờ hữu ích/tuần | Giờ/4 tuần |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Thang 1–5: 1 mới làm quen, 2 cần kèm, 3 làm phần thông thường, 4 
 
 ## Xác nhận quỹ giờ theo từng tuần
 
-Bảng hiện tại dùng một mức giờ rảnh cố định cho bốn tuần. Trước khi áp dụng, từng người trừ lịch học, lịch thi và việc cá nhân ở từng tuần, rồi xác nhận số còn lại. Chỉ nhân hệ số 0,75 sau bước này. Không cần công khai lịch cá nhân chi tiết trong hồ sơ nộp.
+Bảng hiện tại dùng một mức giờ rảnh cố định cho bốn tuần. Ngày 12/12/2026, nhóm xác nhận đã trừ lịch học, lịch thi và việc cá nhân của từng thành viên trong bốn tuần. Chỉ nhân hệ số 0,75 sau bước này. Không cần công khai lịch cá nhân chi tiết trong hồ sơ nộp.
 
 | Tuần | Khoảng ngày | Nội dung cần xác nhận |
 | --- | --- | --- |

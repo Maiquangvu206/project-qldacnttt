@@ -10,15 +10,25 @@ Dấu kiểm chỉ áp dụng cho tiêu chí có minh chứng trong bản làm v
 - [x] **C06.** Đánh dấu các gói sigma từ 2 giờ và giải thích cách giảm rủi ro. Xem tệp 02–03.
 - [x] **C07.** Mỗi gói có cơ sở ước lượng cụ thể. Xem cột cơ sở ở tệp 02.
 - [x] **C08.** Focus Factor 0,75 và dự phòng tách riêng 15%. Xem tệp 01, 02 và 05.
-- [ ] **C09.** Từng thành viên xác nhận lịch học, thi và lịch cá nhân. Quỹ tệp 01 hiện là giả định.
-- [x] **C10.** Theo quỹ giả định, phương án không quá tải và độ chênh cả dự án là 12,50 điểm phần trăm. Tính lại khi xác nhận C09.
+- [x] **C09.** Cả 5 thành viên đã xác nhận quỹ giờ trong tệp 01 sau khi trừ lịch học, thi và việc cá nhân.
+- [x] **C10.** Theo quỹ giờ đã xác nhận, phương án không quá tải và độ chênh cả dự án là 12,50 điểm phần trăm.
 - [x] **C11.** Có ma trận kỹ năng dự kiến, khoảng trống LLM, người dự phòng và giờ hỗ trợ. Thành viên cần xác nhận điểm ở tệp 01.
 - [x] **C12.** Có đánh giá dữ liệu giả lập, cấu hình, hạn mức và phương án dùng máy cá nhân/phản hồi mô phỏng. Xem tệp 05. Cấu hình thực tế còn chờ kiểm tra.
-- [ ] **C13.** Chờ rà và cập nhật Estimate, Start Date và Target Date trên GitHub Projects. Bảng tệp 03 là dữ liệu chuẩn bị nhập.
-- [ ] **C14.** Chờ cả 5 thành viên tự rà phần ước lượng và có commit cá nhân mang mã `[task03]`.
-- [ ] **C15.** Thay đổi hiện nằm trong thư mục nhóm trên nhánh nhóm. Rà lại phạm vi tệp trước khi nộp để xác nhận tiêu chí này.
+- [x] **C13.** Đã đối chiếu Estimate, Start Date và Target Date của 10 Issue trên [Table](https://github.com/users/Maiquangvu206/projects/5/views/1) với tệp 03. Tổng 85 giờ công từ 30/11 đến 27/12/2026.
+- [x] **C14.** Cả 5 thành viên đã tự rà phần ước lượng và có commit cá nhân mang mã `[task03]`.
+- [x] **C15.** Đã kiểm tra nhánh nhom08-66httt2. Các tệp thay đổi so với origin/main trong lịch sử nhánh đều thuộc thư mục nhóm.
 
-## Bảng minh chứng cần bổ sung trước khi nộp
+## Bảng đối chiếu đóng góp Task 03
+
+| Thành viên | Phần đã rà | Commit |
+| --- | --- | --- |
+| Vũ Mai Quang | Cơ cấu nguồn lực và quỹ giờ | 549aa64 |
+| Đỗ Minh Tiên | Ước lượng PERT | c2d98cb |
+| Phan Hoàng Lê Vy | Cân bằng tải | a408183 |
+| Đỗ Minh Hiếu | Checklist và minh chứng | 581bc4d |
+| Lê Thị Thu Huyền | Hạ tầng, chi phí và dự phòng | e19f213 |
+
+## Hướng dẫn kiểm tra lại minh chứng
 
 | Tiêu chí | Cần lưu gì | Người rà dự kiến |
 | --- | --- | --- |

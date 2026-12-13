@@ -20,36 +20,18 @@
 | 5 | Phan Hoàng Lê Vy | 2451160854 | 66HTTT2 | Thành viên (Dev/QA) | Phát triển chức năng, lập kế hoạch kiểm thử và viết tài liệu | 20,00% | phanhoanglevy6811@gmail.com |
 ---
 
-## 3. Cấu Trúc Thư Mục Và Danh Mục Bàn Giao (Deliverables)
+## 3. Danh mục bàn giao
 
-Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải được đặt trong thư mục nhóm theo cấu trúc khuyến nghị:
+| Hồ sơ | Nội dung |
+| --- | --- |
+| [Task 01](projects/01-nckh/01-pham-vi-du-an/) | Mục tiêu, phạm vi, WBS, RACI và kiểm soát thay đổi |
+| [Task 02](projects/01-nckh/02-github-projects/) | Cấu hình GitHub Projects, bảng ánh xạ WBS với Issue và ảnh minh chứng |
+| [Task 03](projects/01-nckh/03-uoc-luong-nguon-luc/) | Nguồn lực, PERT, cân bằng tải, checklist và dự toán |
 
-```text
-nhom08-66httt2/
-├── danhsachnhom.md              # Tệp tin thông tin nhóm này
-├── README.md                    # (Tùy chọn) Tổng quan dự án và hướng dẫn xem tài liệu/chạy demo
-├── docs/                        # Hồ sơ quản lý dự án và báo cáo đồ án
-│   ├── 01_project_charter/      # Tôn chỉ dự án, tuyên bố phạm vi
-│   ├── 02_ke_hoach/             # WBS, biểu đồ Gantt (.mpp/.xlsx), kế hoạch chi phí và nhân lực
-│   ├── 03_giam_sat_rui_ro/      # Sổ đăng ký rủi ro, biên bản họp, báo cáo tiến độ
-│   └── baocao_doan.pdf          # Báo cáo tổng kết đồ án
-└── src/                         # (Nếu có) Mã nguồn sản phẩm / prototype minh họa
-    ├── backend/
-    ├── frontend/
-    └── database/
-```
+## 4. Hướng dẫn mở tài liệu và kiểm tra kế hoạch
 
----
+1. Mở [nhánh nhóm](https://github.com/Maiquangvu206/project-qldacnttt/tree/nhom08-66httt2/nhom08-66httt2) bằng trình duyệt. Chọn hồ sơ ở mục 3 và đọc các tệp Markdown theo thứ tự số. Khi xem ngoại tuyến bằng VS Code, nhấn Ctrl+Shift+V để xem trước.
+2. Dùng [Table](https://github.com/users/Maiquangvu206/projects/5/views/1) để tra mã WBS, người phụ trách, mốc bàn giao và Estimate theo giờ công. Chọn tiêu đề Issue để xem chi tiết.
+3. Xem [Board](https://github.com/users/Maiquangvu206/projects/5/views/2) để kiểm tra trạng thái và [Roadmap](https://github.com/users/Maiquangvu206/projects/5/views/6) để đối chiếu ngày bắt đầu và kết thúc với kế hoạch Task 03.
 
-## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
-
-### 4.1. Công cụ và môi trường yêu cầu
-- Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
-- Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
-- Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
-- Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
-
-### 4.2. Các bước cài đặt và khởi chạy
-1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
-2. Bước 2: Cài đặt các gói phụ thuộc.
-3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+Ba bài thực hành bàn giao hồ sơ quản lý dự án. Người đọc không cần cài ứng dụng hay cơ sở dữ liệu để xem hồ sơ.
