@@ -8,6 +8,21 @@
 - **API:** Dự trù tối đa 70 lượt, gồm 45 lượt xây dựng và 25 lượt kiểm thử. Với giả định 2.000 token/lượt, trần sử dụng là 140.000 token. Dùng phản hồi mô phỏng khi mất mạng, hết hạn mức hoặc cần tái hiện lỗi.
 - **Công cụ:** 5 tài khoản GitHub, IDE và trình duyệt sẵn có. Dự kiến không mua giấy phép, tên miền và thiết bị khảo sát.
 
+## Bảng cung ứng và dự toán phi nhân lực
+
+Đơn giá bằng 0 là chi phí tăng thêm dự kiến khi dùng tài nguyên sẵn có. Dòng API là hạn mức cho một gói sử dụng nội bộ, chưa có báo giá. Bảng ngân sách bên dưới tổng hợp lại các khoản này.
+
+| Nhóm | Hạng mục | Số lượng | Đơn vị | VNĐ/đơn vị | Tổng VNĐ | Giới hạn và phương án thay thế |
+|---|---|---:|---|---:|---:|---|
+| Hạ tầng | Máy cá nhân | 5 | máy | 0 | 0 | Kiểm tra CPU và RAM trước demo, đổi sang máy thứ hai nếu chạy không ổn định |
+| Hạ tầng | GPU đám mây | 0 | giờ | 0 | 0 | Không huấn luyện hoặc chạy mô hình cục bộ, không cần VRAM chuyên dụng |
+| Hạ tầng | Hosting và tên miền | 0 | tháng | 0 | 0 | Chạy trên máy nhóm, không cam kết truy cập công khai |
+| Dữ liệu | Ca nghiệm thu tự tạo | 5 | bộ | 0 | 0 | Dưới 50 MB cho dữ liệu văn bản, tạo lại từ đặc tả nếu thiếu tệp |
+| API | Dịch vụ LLM cho #7 và #9 | 1 | gói tối đa 70 lượt | 100.000 | 100.000 | Dừng gọi thật nếu chưa rõ quyền dùng, giá hoặc hết hạn mức. Chuyển sang mẫu cho phần kiểm thử độc lập |
+| Công cụ | GitHub | 5 | tài khoản | 0 | 0 | Cần quyền truy cập Project. Khi gián đoạn, ghi thay đổi cục bộ và đồng bộ lại khi có quyền |
+| Công cụ | IDE và trình duyệt | 5 | bộ | 0 | 0 | Dùng bản có quyền sử dụng phù hợp, đổi công cụ nếu tính năng cần trả phí |
+| **Tổng** | **Trước dự phòng** | | | | **100.000** | |
+
 ## Ngân sách tiền mặt dự kiến
 
 Trần API **100.000 VNĐ** là mức giả định để nhóm xác nhận, không phải giá của nhà cung cấp. Chi phí thực tế phải đối chiếu bảng giá và khả năng chi trả trước khi mua.
@@ -60,3 +75,13 @@ Với giả định mỗi lượt có 1.000 token đầu vào và 1.000 token đ
 - Xác nhận tệp đầu vào dùng lịch và mã nhiệm vụ giả lập. Không cần đưa thông tin cá nhân thật vào dữ liệu demo.
 - Ghi số lượt, token và phần tiền thực tế theo chứng từ hoặc bảng sử dụng của nhà cung cấp. Khoản chưa phát sinh giữ ở cột dự kiến.
 - Nếu dùng giờ dự phòng, ghi người làm, số giờ và đơn giá quy đổi tương ứng. Tiền quy đổi nhân công và chi tiền mặt được theo dõi riêng.
+
+## Kết luận khả thi theo năm câu hỏi nghiệm thu
+
+1. **Nguồn và quyền sử dụng dữ liệu.** Nhóm tự tạo dữ liệu từ [đặc tả NT-01 đến NT-05](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md). Không tải bộ dữ liệu bên ngoài. Nếu bổ sung dữ liệu chưa rõ quyền sử dụng, dừng ca liên quan cho đến khi có nguồn hợp lệ.
+2. **Khối lượng gắn nhãn.** Trong #9, 2 giờ cho 5 bộ tương đương trung bình 24 phút/bộ để tạo đầu vào, gắn mã và ghi kết quả mong đợi. Đây là nhãn ca kiểm thử, không phải nhãn huấn luyện. Bốn giờ chạy thử bao gồm cả hai biến thể của NT-04 và NT-05. Giữ riêng 5 giờ sửa lỗi và chạy lại trong M.
+3. **Cấu hình.** #6–#10 dùng trình duyệt và dịch vụ từ xa. Chưa có số đo RAM thực tế. Hiếu cần chạy NT-01 và NT-05 trên hai máy, ghi cấu hình, lỗi và khả năng mở lại lịch. Chỉ xác nhận máy sẵn sàng sau khi chạy thành công.
+4. **API và hosting.** Hosting cục bộ có chi phí tăng thêm 0 VNĐ. Với 70.000 token mỗi chiều và giá A, B tính bằng VNĐ trên một triệu token đầu vào và đầu ra, chi phí dự kiến là 0,07 × (A + B) cộng các phí khác. So với 100.000 VNĐ trước khi gọi. Nếu chưa chọn dịch vụ hoặc chưa có giá, khả năng chạy thật vẫn chưa được xác nhận.
+5. **Khi hết hạn mức.** Tiên chuẩn bị mẫu hợp lệ, mẫu thời lượng âm và tình huống hết thời gian chờ theo NT-04. Vy kiểm tra khả năng giữ dữ liệu và nhập tay. Thiếu quyền API thì hoãn kiểm tra kết nối thật của #7, ghi rõ phần chưa nghiệm thu trong #9 và #10. Phản hồi mô phỏng chỉ chứng minh cách ứng dụng xử lý đầu vào.
+
+**Kết luận.** Phương án cục bộ phù hợp để chuẩn bị và kiểm thử quy tắc với dữ liệu giả lập. Quyết định demo tích hợp thật còn phụ thuộc vào kết quả thử máy, quyền API, đơn giá và quỹ giờ trước hạn trong [bảng cân bằng](./03_danh_gia_va_can_bang_nguon_luc.md).

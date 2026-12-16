@@ -2,9 +2,9 @@
 
 ## Mốc lấy từ GitHub Projects
 
-Ảnh view Table của Project `nhom08-66httt2` cho thấy issue #1–#10 đều có assignee, ngày bắt đầu, ngày đích và trạng thái Todo tại thời điểm chụp. Cột Estimate bị cắt và ảnh không hiển thị Milestone. Những ngày dưới đây là mốc đang hiển thị, đồng thời là mốc đề xuất giữ lại trong phương án cân bằng bằng cách chia giờ hỗ trợ. Cần kiểm tra lại trạng thái thực tế trước khi cập nhật.
+Nguồn đối chiếu là [ánh xạ Task 02](../02-github-projects/02_bang_anh_xa_wbs_issues.md), [ảnh Table](../02-github-projects/images/table_view.png) và nhật ký ngày 12/12/2026 ở cuối tệp. Bảng ánh xạ ghi #1–#5 Done, #6–#10 Todo tại thời điểm lập bảng. Các mốc dưới đây là kế hoạch, không dùng làm bằng chứng số giờ thực tế hoặc trạng thái hiện tại.
 
-| WBS | Issue | Assignee trong ảnh | Start Date (2026) | Target Date (2026) | Estimate PERT (giờ) |
+| WBS | Issue | Assignee | Start Date (2026) | Target Date (2026) | Estimate PERT (giờ) |
 | --- | --- | --- | --- | --- | --- |
 | 1.1.1 | #1 | Maiquangvu206 | 30/11 | 01/12 | 4,00 |
 | 1.1.2 | #2 | DoMinhTien21 | 02/12 | 03/12 | 5,00 |
@@ -40,7 +40,7 @@ Assignee chịu trách nhiệm đầu ra. Mỗi số trong bảng là giờ côn
 
 ## Mức sử dụng trước và sau điều chỉnh
 
-Trước điều chỉnh quy toàn bộ E cho assignee trong ảnh. Sau điều chỉnh dùng giờ ở bảng trên. Utilization = giờ được giao / giờ hữu ích. Tính theo phần trăm chưa làm tròn: dưới 60% dư tải, 60–85% an toàn, trên 85–100% cận biên, trên 100% quá tải.
+Trước điều chỉnh quy toàn bộ E cho assignee. Sau điều chỉnh dùng giờ ở bảng trên. Utilization = giờ được giao / giờ hữu ích. Tính theo phần trăm chưa làm tròn: dưới 60% dư tải, 60–85% tối ưu, trên 85–100% cận biên, trên 100% quá tải.
 
 | Giai đoạn | Thành viên | Quỹ giờ | Trước (giờ / %) | Sau (giờ / %) |
 | --- | --- | --- | --- | --- |
@@ -75,11 +75,27 @@ Chênh lệch cao nhất – thấp nhất toàn dự án giảm từ **133,33**
 - **#7 – tích hợp LLM:** Theo điểm dự kiến, chỉ Tiên đạt mức 4. Đây là điểm nghẽn đơn điểm. Dùng một phần giờ hỗ trợ của Vy để ghép cặp, chạy thử dữ liệu mẫu và viết lại các bước xử lý lỗi. Nếu API chưa sẵn sàng, thử luồng với phản hồi mô phỏng và ghi rõ chế độ đã dùng.
 - **#8 – giữ trạng thái khi lập lại lịch:** Vy có thể xây dựng với lịch mẫu, nhưng cần Tiên rà cách nhận và áp dụng lịch mới trước khi tích hợp. Kiểm NT-03 sớm để tránh lỗi ghi đè việc đã xong.
 - **#9 và #10 – bàn giao tuần cuối:** Hiếu rà phiếu lỗi, Huyền chuẩn bị dữ liệu và Quang so kết quả với báo cáo. Chốt nội dung báo cáo sau khi có kết quả #9. Nếu một người mất giờ do thi, rà quỹ tuần đó rồi giãn mốc hoặc giao lại phần hỗ trợ.
-- Ngày #1–#5 đã qua theo ảnh nhưng trạng thái vẫn là Todo. Đối chiếu với tài liệu TASK01 đã nộp để cập nhật trạng thái theo thực tế. Quỹ trong bảng là quỹ kế hoạch, không dùng thay số giờ đã làm.
+## Điều chuyển giờ và trách nhiệm
 
-## Đồng bộ sau khi nhóm xác nhận
+Ngày rà soát phương án 16/12/2026. Bảng tái hiện cách phân bổ trong kế hoạch đã đối chiếu ngày 12/12. Các dòng trước ngày rà soát không phải nhật ký chấm công. Nhóm dùng Resource Smoothing, giữ nguyên người chịu trách nhiệm, ngày và tiêu chí nghiệm thu.
 
-Kiểm tra quỹ giờ và bảng Estimate hiện tại, rồi nhập E và ngày đã thống nhất cho #1–#10 trên cùng Project. Nếu phải dời mốc, sửa bảng này và Project cùng lúc. Ghi nhận một ảnh Table thấy đủ Estimate và ngày sau cập nhật.
+| Gói và nguyên nhân | Người giao | Người nhận hỗ trợ (giờ công) | Giờ giữ lại |
+|---|---|---|---:|
+| #6 vượt quỹ Hiếu ở 1.2 nếu làm một mình | Hiếu | Quang 1, Huyền 1, Tiên 2, Vy 1 | 7 |
+| #7 cần 22 giờ trong khi Tiên chỉ có 15 giờ ở 1.2 | Tiên | Quang 3, Huyền 3, Hiếu 1, Vy 4 | 11 |
+| #8 cần dành thời gian cho Vy ghép cặp ở #7 | Vy | Quang 3, Huyền 3, Tiên 1, Hiếu 1 | 4 |
+| #9 và #10 trùng tuần, riêng Vy chỉ có 6 giờ cho 20 giờ việc | Vy | #9 giao Quang 1, Huyền 2, Tiên 2, Hiếu 4. #10 giao Quang 3, Huyền 2, Tiên 2 | 3 + 1 |
+
+| Thành viên | Giao đi (h) | Nhận về (h) | Thay đổi ròng (h) | Phân loại trước → sau | Còn lại (h) |
+|---|---:|---:|---:|---|---:|
+| Quang | 0 | 11 | +11 | Dư tải → Tối ưu | 3 |
+| Huyền | 0 | 11 | +11 | Dư tải → Tối ưu | 4 |
+| Tiên | 11 | 7 | −4 | Cận biên → Tối ưu | 7 |
+| Hiếu | 5 | 6 | +1 | Tối ưu → Tối ưu | 5 |
+| Vy | 24 | 5 | −19 | Quá tải → Tối ưu | 7 |
+| Tổng | 40 | 40 | 0 | 85/111 = 76,58% sau cân bằng | 26 |
+
+Nếu điều chuyển không giải quyết được quá tải vì thiếu kỹ năng hoặc hết thời gian trước hạn, Quang đề xuất dời mốc (Resource Leveling), rà các gói phụ thuộc và cập nhật Project sau khi thống nhất. Khi thay đổi kế hoạch, ghi trên Issue ngày, lý do, E cũ và mới, người chịu trách nhiệm cùng mốc mới.
 
 ## Tải từng tuần sau điều chỉnh
 
@@ -92,6 +108,31 @@ Mỗi ô ghi giờ được giao trên giờ hữu ích. Tuần 2 và tuần 3 c
 | 14/12–20/12 | 4/4,50 | 4/4,50 | 7/7,50 | 4/5,25 | 5/6,00 | 24 |
 | 21/12–27/12 | 4/4,50 | 4/4,50 | 4/7,50 | 4/5,25 | 4/6,00 | 20 |
 | Toàn dự án | 15/18,00 | 14/18,00 | 23/30,00 | 16/21,00 | 17/24,00 | 85 |
+
+### Kiểm tra các gói chạy chồng tuần
+
+| Khoảng thực hiện dự kiến | Issue | Quang | Huyền | Tiên | Hiếu | Vy | Tổng giờ |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 07–13/12 | #6 | 1 | 1 | 2 | 5 | 1 | 10 |
+| 10–13/12 | #7 | 2 | 2 | 5 | 0 | 3 | 12 |
+| 14–15/12 | #6 | 0 | 0 | 0 | 2 | 0 | 2 |
+| 14–17/12 | #7 | 1 | 1 | 6 | 1 | 1 | 10 |
+| 14–20/12 | #8 | 3 | 3 | 1 | 1 | 4 | 12 |
+
+Cách chia đề xuất trên cho phép kiểm tra cả hai chiều. Tuần 2 có 10 + 12 = 22 giờ, tuần 3 có 2 + 10 + 12 = 24 giờ. Riêng #7 có 12 + 10 = 22 giờ. Giai đoạn chuẩn bị dùng dữ liệu mẫu. Chỉ nghiệm thu phần nối thật khi đã nhận được đầu ra của gói trước.
+
+### Khả năng huy động dự phòng
+
+| Tuần | Quỹ hữu ích (h) | Đã giao (h) | Còn lại (h) | Người cần theo dõi |
+|---|---:|---:|---:|---|
+| 1 | 27,75 | 19 | 8,75 | Quang 88,89% |
+| 2 | 27,75 | 22 | 5,75 | Tiên 93,33%, Hiếu 95,24% |
+| 3 | 27,75 | 24 | 3,75 | Quang và Huyền 88,89%, Tiên 93,33% |
+| 4 | 27,75 | 20 | 7,75 | Quang và Huyền 88,89% |
+
+**Giới hạn quan trọng ở ngày 16/12.** Hai tuần cuối còn tối đa 11,50 giờ theo kế hoạch cả tuần, ít hơn dự phòng 12,75 giờ tới 1,25 giờ. Phần thực sự còn dùng được có thể thấp hơn vì tuần 3 đã bắt đầu. Không chuyển giờ rảnh đã qua sang tuần sau. Tiên chỉ còn 0,50 giờ theo kế hoạch tuần 3 và chưa chắc còn trống trước hạn #7 ngày 17/12. Cần đối chiếu giờ đã dùng và ca trống trước khi nhận thêm việc.
+
+Chênh lệch 12,50 điểm phần trăm áp dụng cho toàn dự án. Tuần 1 chênh 31,75 điểm, tuần 2 chênh 28,57 điểm, tuần 3 chênh 17,14 điểm và tuần 4 chênh 35,56 điểm. Các tuần vượt khuyến nghị 20 điểm cần rà theo khả năng thay thế. Ví dụ tuần 4, nếu Tiên còn giờ, có thể nhận thêm phần soát hướng dẫn kỹ thuật từ Quang và Huyền sau khi hai người thống nhất.
 
 ### Bàn giao để giữ mốc
 
