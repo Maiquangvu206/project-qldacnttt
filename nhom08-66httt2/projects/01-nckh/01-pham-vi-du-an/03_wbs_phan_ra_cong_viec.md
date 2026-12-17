@@ -80,3 +80,7 @@
 ### Ví dụ bàn giao từ 1.2.2 sang 1.2.3
 
 Tiên bàn giao lịch mẫu có mã nhiệm vụ, thời điểm bắt đầu và kết thúc, cùng danh sách việc chưa xếp. Vy dùng lịch đó để thử lưu kế hoạch, đánh dấu một nhiệm vụ đã xong và xếp lại phần còn lại. Nếu lịch mới làm thay đổi việc đã hoàn thành, hai người ghi lại đầu vào đã dùng và xác định lỗi xảy ra ở dữ liệu hay bước cập nhật tiến độ.
+
+## Điều kiện bàn giao khi hai gói chạy song song
+
+#7 có thể thử phản hồi mẫu khi #6 đang làm giao diện nhưng phải nhận ba mẫu nhập trước khi nối thật. #8 thử lưu trạng thái bằng lịch giả lập và chỉ kiểm được luồng trọn vẹn sau khi nhận lịch từ #7. #9 ghi phiên bản tích hợp của #6–#8 và kết quả từng ca. #10 có thể soạn khung trước, chỉ chốt kết luận sau khi có phiếu của #9. Các bước này nằm trong 10 gói hiện có.
