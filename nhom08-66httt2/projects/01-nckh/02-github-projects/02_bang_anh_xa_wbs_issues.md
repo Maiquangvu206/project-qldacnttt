@@ -2,25 +2,25 @@
 
 Bảng này nối **10 gói WBS cấp 3** với issue #1–#10 của bản web demo. Dùng [WBS TASK01](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md) để kiểm tra mã gói và [RACI](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md) để kiểm tra người thực hiện.
 
-- **Issue, assignee và milestone** lấy từ kho Fork. **Start Date, Target Date và Status** ghi theo [ảnh Table đã lưu](./images/table_view.png).
+- Ngày 17/12/2026 nhóm dùng GitHub CLI đọc lại [Project #5](https://github.com/users/Maiquangvu206/projects/5/views/1). [Ảnh ngày 13/12](./images/table_view.png) chỉ phản ánh lần chụp trước.
 - **Estimate** là giờ công kế hoạch. Nhóm đã đối chiếu với Task 03 và kiểm tra các liên kết **Depends on** trong từng Issue.
 
 ## Ma trận truy vết
 
-| Mã WBS | Gói công việc | Issue | Milestone | R (GitHub) | Estimate (giờ) | Start Date | Target Date | Depends on | Status trong ảnh |
+| Mã WBS | Gói công việc | Issue | Milestone | R (GitHub) | Estimate (giờ) | Start Date | Target Date | Depends on | Status 17/12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.1 | Viết tổng quan và mục tiêu SMART | [#1](https://github.com/Maiquangvu206/project-qldacnttt/issues/1) | [1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | Maiquangvu206 | 4 | 30/11/2026 | 01/12/2026 | — | Done |
 | 1.1.2 | Chốt phạm vi web demo và tiêu chí nghiệm thu | [#2](https://github.com/Maiquangvu206/project-qldacnttt/issues/2) | [1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | DoMinhTien21 | 5 | 02/12/2026 | 03/12/2026 | #1 | Done |
 | 1.1.3 | Lập cây và từ điển WBS | [#3](https://github.com/Maiquangvu206/project-qldacnttt/issues/3) | [1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | phanhoanglevy | 4 | 04/12/2026 | 04/12/2026 | #2 | Done |
 | 1.1.4 | Lập ma trận RACI | [#4](https://github.com/Maiquangvu206/project-qldacnttt/issues/4) | [1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | hieuhayho1204 | 3 | 05/12/2026 | 05/12/2026 | #3 | Done |
 | 1.1.5 | Soạn quy trình kiểm soát thay đổi | [#5](https://github.com/Maiquangvu206/project-qldacnttt/issues/5) | [1.1](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | huyenthule | 3 | 06/12/2026 | 06/12/2026 | #2, #3, #4 | Done |
-| 1.2.1 | Xây dựng màn hình nhập và chỉnh kế hoạch | [#6](https://github.com/Maiquangvu206/project-qldacnttt/issues/6) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | hieuhayho1204 | 12 | 07/12/2026 | 15/12/2026 | #2 | Todo |
-| 1.2.2 | Tích hợp gợi ý AI và xếp phiên học | [#7](https://github.com/Maiquangvu206/project-qldacnttt/issues/7) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | DoMinhTien21 | 22 | 10/12/2026 | 17/12/2026 | #2, #6 | Todo |
-| 1.2.3 | Theo dõi tiến độ và lập lại lịch | [#8](https://github.com/Maiquangvu206/project-qldacnttt/issues/8) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | phanhoanglevy | 12 | 14/12/2026 | 20/12/2026 | #6, #7 | Todo |
-| 1.3.1 | Chạy nghiệm thu NT-01 đến NT-05 | [#9](https://github.com/Maiquangvu206/project-qldacnttt/issues/9) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 12 | 21/12/2026 | 25/12/2026 | #6, #7, #8 | Todo |
-| 1.3.2 | Tổng hợp báo cáo và hướng dẫn chạy demo | [#10](https://github.com/Maiquangvu206/project-qldacnttt/issues/10) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 8 | 22/12/2026 | 27/12/2026 | #9 | Todo |
+| 1.2.1 | Xây dựng màn hình nhập và chỉnh kế hoạch | [#6](https://github.com/Maiquangvu206/project-qldacnttt/issues/6) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | hieuhayho1204 | 36 | 07/12/2026 | 15/12/2026 | #2 | In Progress |
+| 1.2.2 | Tích hợp gợi ý AI và xếp phiên học | [#7](https://github.com/Maiquangvu206/project-qldacnttt/issues/7) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | DoMinhTien21 | 50 | 10/12/2026 | 17/12/2026 | #2, #6 | Todo |
+| 1.2.3 | Theo dõi tiến độ và lập lại lịch | [#8](https://github.com/Maiquangvu206/project-qldacnttt/issues/8) | [1.2](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | phanhoanglevy | 30 | 14/12/2026 | 20/12/2026 | #6, #7 | Todo |
+| 1.3.1 | Chạy nghiệm thu NT-01 đến NT-05 | [#9](https://github.com/Maiquangvu206/project-qldacnttt/issues/9) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 30 | 21/12/2026 | 25/12/2026 | #6, #7, #8 | Todo |
+| 1.3.2 | Tổng hợp báo cáo và hướng dẫn chạy demo | [#10](https://github.com/Maiquangvu206/project-qldacnttt/issues/10) | [1.3](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | phanhoanglevy | 24 | 22/12/2026 | 27/12/2026 | #9 | Todo |
 
-Tổng thời lượng sơ bộ là **85 giờ công**. Giai đoạn 1.1 có **5 issue / 19 giờ**, giai đoạn 1.2 có **3 issue / 46 giờ**, giai đoạn 1.3 có **2 issue / 20 giờ**.
+Tổng mới **189 giờ công** gồm 19 giờ cho 1.1, 116 giờ cho 1.2 và 54 giờ cho 1.3. Mốc cũ 85 giờ được lưu trong [bảng chênh lệch](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
 
 ## Bàn giao giữa các gói do Vy phụ trách
 
@@ -120,9 +120,9 @@ Người xác nhận lấy theo vai trò A trong RACI. Các nhãn dưới đây 
 - #8 bắt đầu trước hạn #7. Vy có thể làm phần lưu trạng thái bằng lịch mẫu. Khi #7 giao lịch hợp lệ và danh sách việc chưa xếp, Vy kiểm lại kết quả đổi thời gian.
 - #9 cần đầu ra của #6–#8 trước khi nghiệm thu. #10 có thể chuẩn bị khung báo cáo song song, nhưng chỉ ghi kết luận đạt hay chưa đạt sau khi có minh chứng từ #9.
 
-## Điểm cần chốt trong bản nộp
+## Nhật ký đối chiếu
 
-- **Hạn #8:** Ảnh Table ghi 20/12/2026. Milestone 1.2 ở lần đối chiếu ghi 19/12/2026. Giữ hai mốc theo nguồn tương ứng đến khi nhóm có minh chứng về mốc đã chốt.
+- **17/12/2026.** Milestone 1.2 và #8 cùng hạn 20/12. #6 đang làm, đã trễ hạn 15/12. #7 chưa bắt đầu dù đến hạn hôm nay. #8–#10 vẫn Todo, phụ thuộc kết quả tích hợp.
 - **Trạng thái ngày 13/12/2026.** #1–#5 đã hoàn tất 10 tiêu chí và đóng với lý do Completed. #6–#10 vẫn ở Todo. [CR-01](https://github.com/Maiquangvu206/project-qldacnttt/issues/11) nằm ngoài 10 gói và đã đóng với lý do Not planned.
 
 ### Cách ghi minh chứng trong issue
