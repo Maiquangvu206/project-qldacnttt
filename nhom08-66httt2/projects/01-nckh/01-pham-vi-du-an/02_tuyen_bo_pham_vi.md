@@ -87,3 +87,17 @@ Dùng dữ liệu giả lập và cố định phản hồi AI theo từng ca. G
 - **Kết luận** ghi đạt, chưa đạt hoặc chưa chạy. Với ca chưa đạt, lưu các bước để người sửa có thể chạy lại.
 
 Nhóm dùng kết quả thực tế trong báo cáo. Các giá trị ở bảng trên là điều kiện thử và kết quả dự kiến.
+
+## Ranh giới gợi ý AI, quy tắc xếp lịch và cách kiểm NT-02, NT-04
+
+### Ranh giới giữa gợi ý AI và quy tắc lập lịch
+
+- **Phần việc của AI (gợi ý đầu vào):** Khi gọi dịch vụ AI (dự kiến dùng OpenAI API với mô hình GPT-5 mini hoặc phản hồi mô phỏng cố định khi kiểm thử), AI chỉ đề xuất danh sách các bước học gồm tên bước và ước lượng thời lượng tính bằng phút. AI không tự gán khung giờ cụ thể, không tự bỏ qua giờ rảnh hay hạn nộp và không tự xác nhận lịch.
+- **Phần việc của bộ quy tắc lập lịch (kiểm tra và xếp phiên):** Trước khi tạo lịch, ứng dụng kiểm tra cấu trúc dữ liệu nhận từ AI và điều kiện hợp lệ (tên bước khác rỗng, thời lượng lớn hơn `0`). Sau đó bộ xếp lịch phía ứng dụng tự phân bổ các bước vào khung giờ rảnh theo quy tắc xác định: ưu tiên hạn gần hơn trước, cùng hạn xét mức ưu tiên cao hơn trước, không xếp chồng giờ và không vượt quá hạn nộp.
+- **Xử lý khi AI gặp lỗi:** Nếu AI hết thời gian chờ, mất kết nối hoặc trả về dữ liệu sai định dạng / thời lượng `<= 0`, ứng dụng chặn tạo phiên học từ phản hồi lỗi, hiển thị thông báo lỗi rõ ràng và giữ nguyên toàn bộ mục tiêu, hạn, mức ưu tiên cùng khung giờ rảnh sinh viên đã nhập để người dùng thử lại hoặc chuyển sang nhập nhiệm vụ thủ công.
+
+### Cách kiểm NT-02 và NT-04
+
+- **Kiểm NT-02 (thiếu giờ trước hạn):** Dùng đầu vào cố định gồm hai nhiệm vụ cùng thời lượng 60 phút, cùng hạn (thứ Sáu 17:00), trong đó nhiệm vụ A có mức ưu tiên cao hơn nhiệm vụ B, và chỉ mở một khung giờ rảnh 60 phút (thứ Năm 19:00–20:00). Khi tạo lịch, đối chiếu ba điểm: nhiệm vụ A được xếp đủ 60 phút vào 19:00–20:00; tổng thời lượng đã xếp không vượt quá 60 phút rảnh; nhiệm vụ B xuất hiện riêng ở danh sách chưa xếp với 60 phút còn thiếu thay vì bị đẩy sang ngoài giờ rảnh hoặc quá hạn.
+- **Kiểm NT-04 (lỗi AI và giữ dữ liệu đã nhập):** Chạy hai lượt tách biệt bằng phản hồi AI mô phỏng: lượt 1 mô phỏng AI hết thời gian chờ; lượt 2 mô phỏng dữ liệu gợi ý sai định dạng hoặc có thời lượng âm. Ở cả hai lượt, kiểm tra ứng dụng không sinh phiên học sai, hiển thị đúng thông báo lỗi, giữ nguyên toàn bộ dữ liệu đầu vào trên màn hình và cho phép sinh viên thử lại hoặc thêm nhiệm vụ thủ công.
+- **Trạng thái kiểm chứng (17/12/2026):** Các quy tắc và bước kiểm trên là chuẩn nghiệm thu dự kiến cho gói WBS 1.2.2 (#7). Chưa ghi nhận kết quả chạy thực tế cho NT-02 và NT-04 do chưa có minh chứng bản chạy.
