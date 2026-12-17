@@ -62,3 +62,7 @@ Trong cả hai lượt, trạng thái đã hoàn thành của việc đọc đ�
 - Khi sinh viên đổi lịch, ứng dụng có giữ việc đã xong và kiểm tra lại những phiên bị ảnh hưởng không?
 
 Các mục tiêu trên phục vụ nghiệm thu bản demo trong học phần. Nhóm chưa có dữ liệu để kết luận ứng dụng cải thiện điểm số hoặc kết quả học tập dài hạn.
+
+## Theo dõi mục tiêu tại mốc 27/12/2026
+
+Khi rà mốc gốc, Quang đối chiếu ba mục tiêu với đầu ra từng Issue và phiếu NT-01 đến NT-05. Ghi riêng phần đạt, phần chưa đạt và đường dẫn kiểm chứng. Nếu chưa có bản chạy, ghi chưa kiểm chứng thay vì suy ra kết quả từ tiến độ tài liệu. Lịch tám tuần ở Task 03 là phương án khắc phục, chưa thay đổi hạn gốc.
