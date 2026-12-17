@@ -15,22 +15,22 @@ Dấu kiểm chỉ áp dụng cho tiêu chí có minh chứng trong bản làm v
 
 - [x] **C05.** Đủ O, M, P, E và sigma theo công thức. Xem bảng PERT tệp 02.
 - [x] **C06.** Đánh dấu các gói sigma từ 2 giờ và giải thích cách giảm rủi ro. Xem tệp 02–03.
-- [x] **C07.** Mỗi gói có cơ sở ước lượng cụ thể. Xem cột cơ sở ở tệp 02.
+- [x] **C07.** Tệp 02 mục 2 đối chiếu công nghệ, đầu ra, số giờ M và hai biên O/P của từng gói. Công nghệ là dự kiến, chưa có số giờ thực tế để đối chiếu.
 - [x] **C08.** Focus Factor 0,75 và dự phòng tách riêng 15%. Xem tệp 01, 02 và 05.
 
 ## C. Tải và tính khả thi
 
 Xem [quỹ giờ và ma trận](./01_co_cau_va_nang_luc_nguon_luc.md), [bảng điều chuyển](./03_danh_gia_va_can_bang_nguon_luc.md) và [năm câu hỏi khả thi](./05_du_toan_chi_phi_va_ha_tang.md).
 
-- [x] **C09.** Cả 5 thành viên đã xác nhận quỹ giờ trong tệp 01 sau khi trừ lịch học, thi và việc cá nhân.
-- [x] **C10.** Theo quỹ giờ đã xác nhận, phương án không quá tải và độ chênh cả dự án là 12,50 điểm phần trăm. Tuần 1, 2 và 4 còn chênh trên 20 điểm. Xem phân tích theo tuần tại tệp 03.
+- [x] **C09.** Ngày 17/12, nhóm xác nhận đủ 5 người trong 8 tuần sau khi trừ thi, việc cá nhân và nghỉ Tết. Xem tệp 01. Quỹ lịch gốc 111 giờ, lịch thay thế 222 giờ.
+- [x] **C10.** Trong phương án sau cân bằng T1–T8, quỹ đã xác nhận đủ 222 giờ, tải cao nhất một tuần 95,24%, chênh toàn kỳ 7,22 điểm phần trăm. Kết quả này không áp dụng cho hạn gốc 27/12 đang thiếu nguồn lực. Xem tệp 03 mục 4–5.
 - [x] **C11.** Có ma trận kỹ năng dự kiến, khoảng trống LLM, người dự phòng và giờ hỗ trợ. Thành viên cần xác nhận điểm ở tệp 01.
-- [x] **C12.** Có đánh giá dữ liệu giả lập, cấu hình, hạn mức và phương án dùng máy cá nhân/phản hồi mô phỏng. Xem tệp 05. Cấu hình thực tế còn chờ kiểm tra.
+- [x] **C12.** Có đánh giá dữ liệu giả lập, cấu hình, hạn mức và phương án dùng máy cá nhân/phản hồi mô phỏng. Tệp 05 dẫn bảng giá GPT-5 mini và tính 4.095 VNĐ cho 70 lượt. Cấu hình máy và quyền API còn chờ kiểm tra.
 
 ## D. GitHub Projects và Git
 
-- [x] **C13.** Theo nhật ký 12/12/2026 ở tệp 03, nhóm đã đối chiếu Estimate, Start Date và Target Date của 10 Issue trên [Table](https://github.com/users/Maiquangvu206/projects/5/views/1) với tệp 03. Tổng 85 giờ công từ 30/11 đến 27/12/2026.
-- [x] **C14.** Cả 5 thành viên đã tự rà phần ước lượng và có commit cá nhân mang mã `[task03]`.
+- [ ] **C13.** Ngày 17/12/2026 đã đọc lại [Table](https://github.com/users/Maiquangvu206/projects/5/views/1) bằng GitHub CLI. Cả 10 Estimate khớp PERT, tổng 189 giờ. Ngày bắt đầu và kết thúc khớp lịch gốc trong tệp 03 mục 1. Đã đăng và kiểm tra 5 bình luận thay đổi, xem mục 6 tệp 03. Còn mở phần ngày sau cân bằng vì lịch T1–T8 chưa được duyệt và chưa áp dụng lên Project.
+- [x] **C14.** Với bản gốc, cả 5 thành viên đã tự rà phần ước lượng và có commit cá nhân mang mã `[task03]`.
 - [x] **C15.** Đã kiểm tra nhánh nhom08-66httt2. Các tệp thay đổi so với origin/main trong lịch sử nhánh đều thuộc thư mục nhóm.
 
 ## Bảng đối chiếu đóng góp Task 03
@@ -43,12 +43,8 @@ Xem [quỹ giờ và ma trận](./01_co_cau_va_nang_luc_nguon_luc.md), [bảng �
 | Đỗ Minh Hiếu | Checklist và minh chứng | 581bc4d |
 | Lê Thị Thu Huyền | Hạ tầng, chi phí và dự phòng | e19f213 |
 
-## Kết quả rà soát hồ sơ ngày 16/12/2026
+## Đối chiếu dự toán 16/12 và cập nhật 17/12/2026
 
-| Nội dung | Kết quả có thể kiểm tra | Giới hạn minh chứng |
-|---|---|---|
-| C01–C08 | 10 gói, 3 milestone, 85 giờ, tổng phương sai 44 h², dự phòng 12,75 giờ | Các kịch bản trong tệp 02 là ước lượng ban đầu |
-| C09–C10 | Quỹ 111 giờ, giao 85 giờ. Tổng giao đi bằng tổng nhận về 40 giờ | Quỹ chưa giao của tuần 3 và 4 tối đa 11,50 giờ theo kế hoạch cả tuần. Cần cập nhật giờ thực tế trước khi dùng dự phòng |
-| C11–C12 | Dự kiến ghép cặp 6 giờ công. Trần tiền mặt 115.000 VNĐ | Cần xác nhận điểm kỹ năng, chạy thử hai máy và kiểm tra giá cùng quyền dùng API trước demo thật |
-| C13 | [Ảnh Table](../02-github-projects/images/table_view.png), [Roadmap](../02-github-projects/images/roadmap_view.png) và bảng mốc tệp 03 | Ảnh là bản chụp. Nếu Project đã đổi, đối chiếu lại từng dòng trên Table trước khi nộp |
-| C14–C15 | Năm mã commit cá nhân ở trên, nhánh nhom08-66httt2 | Lịch sử Git chỉ chứng minh nội dung đã commit. Bản chỉnh sửa trong thư mục làm việc cần được phân biệt với bản trên GitHub |
+- **C01–C08.** Giữ 10 Issue. #1–#5 có tài liệu, tương ứng 19 giờ dự toán. #6–#10 xây từ đầu, cần 170 giờ cơ sở. Tổng 189 giờ, phương sai 160,89 h², độ lệch chuẩn 12,68 giờ.
+- **C09–C12.** Tổng nhu cầu còn lại 195,50 giờ gồm dự phòng. Ngày 17/12 nhóm xác nhận quỹ 222 giờ. Việc chạy thật còn phụ thuộc cấu hình máy, API và người thay thế ở #7.
+- **C13–C15.** Giữ nguyên mốc gốc, tách lịch đề xuất khỏi Project. Năm commit trên thuộc bản trước. Các thành viên cần rà lại phần được phân công theo bảng mới trước khi đồng bộ.
