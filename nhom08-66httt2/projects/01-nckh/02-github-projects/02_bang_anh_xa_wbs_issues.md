@@ -75,6 +75,8 @@ Nhóm đã đối chiếu hai tiêu chí của mỗi gói #1–#5 với [hồ s�
 
 ### Issue #7
 
+**Minh chứng cần lưu cho #7.** Ghi đầu vào, lịch đầu ra và phần chưa xếp cho NT-01, NT-02. Với NT-04, phân biệt phản hồi mẫu và kết nối thật, ghi cách khôi phục khi phản hồi sai hoặc hết thời gian. Không đưa khóa API vào minh chứng.
+
 **Bàn giao từ #7 sang #8.** Đầu ra gồm danh sách phiên học và những việc chưa có chỗ trước hạn. Dùng dữ liệu hợp lệ từ #6 khi nối luồng thật. Khi AI lỗi, giữ dữ liệu đã nhập để sinh viên thử lại hoặc nhập nhiệm vụ thủ công.
 
 - [ ] Các phiên nằm trong giờ rảnh, không trùng và không vượt hạn.
