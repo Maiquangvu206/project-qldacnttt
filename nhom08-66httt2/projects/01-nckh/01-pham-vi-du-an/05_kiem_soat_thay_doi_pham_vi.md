@@ -65,3 +65,7 @@ Trong ví dụ này, nhóm hoãn đề xuất đến sau bản demo để giữ 
 ### Điều kiện đóng phiếu
 
 Với phiếu đã duyệt, người thực hiện ghi liên kết tới tài liệu hoặc bản demo đã cập nhật và kết quả ca kiểm thử liên quan. Nhóm trưởng đối chiếu với quyết định ban đầu rồi xác nhận đóng. Phiếu hoãn giữ lý do cùng điều kiện xem lại để nhóm có thể mở lại khi có đủ thông tin.
+
+## Đối chiếu phiếu mô phỏng với quyết định trên GitHub
+
+[CR-01 trên Issue #11](https://github.com/Maiquangvu206/project-qldacnttt/issues/11) đã đóng với lý do Not planned ngày 13/12/2026. Theo [quyết định của nhóm trưởng](https://github.com/Maiquangvu206/project-qldacnttt/issues/11#issuecomment-7648744946), bản demo vẫn nhập giờ rảnh thủ công. Không cộng chi phí hoặc giờ công đồng bộ Google Calendar vào #6, #7 hay #9. Nếu xem xét lại, cần đánh giá quyền truy cập và tác động lên kiểm thử trước khi duyệt thay đổi.
