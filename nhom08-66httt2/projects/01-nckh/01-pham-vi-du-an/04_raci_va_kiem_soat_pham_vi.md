@@ -21,11 +21,21 @@ R trực tiếp thực hiện. A chịu trách nhiệm cuối cùng. C được 
 | 1.1.3 | A | C | C | C | R |
 | 1.1.4 | A | C | C | R | I |
 | 1.1.5 | A | R | C | C | I |
-| 1.2.1 | I | C | A | R | C |
-| 1.2.2 | I | C | A/R | C | I |
-| 1.2.3 | I | C | A | C | R |
-| 1.3.1 | I | C | C | A | R |
-| 1.3.2 | A | C | C | I | R |
+| 1.2.1 | C | C | A | R | R |
+| 1.2.2 | C | C | A/R | R | R |
+| 1.2.3 | C | C | A | R | R |
+| 1.3.1 | C | R | R | A | R |
+| 1.3.2 | A | R | R | R | R |
+
+**Điều chỉnh ngày 17/12/2026.** Mỗi gói có một A. Khi nhiều người cùng thực hiện, Assignee trên GitHub là R chính. Các R khác hỗ trợ theo [bảng giờ Task 03](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md). Phần rà soát, xác nhận và tư vấn của A và C cũng tính giờ.
+
+| Issue | R chính | Phần thực hiện phối hợp |
+|---|---|---|
+| #6 | Hiếu | Vy chỉnh phiên. Tiên rà cấu trúc dữ liệu và môi trường chạy. |
+| #7 | Tiên | Vy hỗ trợ lập lịch và thử lỗi trong 10 giờ. Hiếu nối giao diện trong 7 giờ. |
+| #8 | Vy | Hiếu nối giao diện tiến độ. Tiên kiểm tra thay đổi lịch. |
+| #9 | Vy | Huyền chuẩn bị dữ liệu, Tiên xử lý lỗi tích hợp. Hiếu xác nhận kết quả. |
+| #10 | Vy | Huyền rà đặc tả, Tiên soạn hướng dẫn, Hiếu kiểm tra máy demo. Quang duyệt báo cáo. |
 
 Các mã gói công việc tra tại [WBS và từ điển WBS](./03_wbs_phan_ra_cong_viec.md).
 
