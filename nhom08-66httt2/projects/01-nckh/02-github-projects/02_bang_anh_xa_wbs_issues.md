@@ -68,6 +68,8 @@ Nhóm đã đối chiếu hai tiêu chí của mỗi gói #1–#5 với [hồ s�
 
 ### Issue #6
 
+**Minh chứng cần lưu cho #6.** Hiếu giao ba mẫu cùng phiên bản giao diện cho Tiên. Mẫu hợp lệ phải chuyển được sang bộ xếp lịch. Hai mẫu thiếu hạn và sai giờ phải chỉ rõ trường lỗi và giữ nguyên các giá trị hợp lệ. Ghi kết quả thực tế trước khi đánh dấu đạt.
+
 **Đối chiếu #6.** Bàn giao cho #7 ba mẫu nhập: hợp lệ, thiếu hạn và khung giờ sai. Chỉ chuyển dữ liệu hợp lệ sang bộ xếp lịch.
 
 - [ ] Form nhận được mục tiêu, hạn, ưu tiên và khung giờ rảnh.
