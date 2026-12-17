@@ -11,12 +11,16 @@
 | WBS cấp 2 | Milestone | Due date |
 | --- | --- | --- |
 | 1.1 | [Xác định và kiểm soát phạm vi](https://github.com/Maiquangvu206/project-qldacnttt/milestone/1) | 06/12/2026 |
-| 1.2 | [Thiết kế và xây dựng web demo](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | 19/12/2026 |
+| 1.2 | [Thiết kế và xây dựng web demo](https://github.com/Maiquangvu206/project-qldacnttt/milestone/2) | 20/12/2026 |
 | 1.3 | [Kiểm thử và bàn giao](https://github.com/Maiquangvu206/project-qldacnttt/milestone/3) | 27/12/2026 |
 
 Hạn milestone 1.2 đang sớm hơn Target Date của #8 trong ảnh một ngày. Nhóm cần đối chiếu lại rồi chốt đổi hạn milestone hoặc điều chỉnh issue. Bảng truy vết giữ nguyên hai giá trị đã quan sát.
 
+Ngày 17/12/2026 nhóm dời Milestone 1.2 từ 19/12 đến 20/12 để khớp hạn #8. Giữ nguyên ngày từng Issue và mốc cuối 27/12. Ảnh ngày 13/12 là minh chứng lịch sử. Xem [bảng hiện hành](./02_bang_anh_xa_wbs_issues.md) để đối chiếu thay đổi.
+
 ## Labels và Custom Fields
+
+- **Cảnh báo tiến độ** (Text) ghi ngày rà, nguy cơ và việc tiếp theo cho #6–#10. Xem trong chi tiết từng mục trên Project. Quang cập nhật sau mỗi lần rà hạn.
 
 - **Loại công việc theo đề:** `type:research`, `type:docs`, `type:design`, `type:dev`, `type:test`, `type:change-request`.
 - **Ưu tiên theo đề:** `priority:high`, `priority:medium`, `priority:low`.
