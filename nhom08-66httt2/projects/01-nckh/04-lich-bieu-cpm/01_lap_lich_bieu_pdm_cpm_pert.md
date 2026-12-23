@@ -36,33 +36,51 @@ $$\text{Duration (tuần)} = \frac{E_{\text{gói}}}{\sum (\text{Giờ hữu ích
 
 ## 2. Sơ Đồ Mạng PDM & Bảng Tính Đường Găng (CPM)
 
-### 2.1. Quan hệ phụ thuộc (PDM)
-Kế thừa trực tiếp từ cột `Depends on` trong `02_bang_anh_xa_wbs_issues.md` (mặc định quan hệ **FS — Finish-to-Start**):
-- `#1` $\rightarrow$ `#2`
-- `#2` $\rightarrow$ `#3` $\rightarrow$ `#4` $\rightarrow$ `#5` (nhánh tài liệu quản trị)
-- `#2` $\rightarrow$ `#6` $\rightarrow$ `#7` $\rightarrow$ `#8` $\rightarrow$ `#9` $\rightarrow$ `#10` (nhánh phát triển & nghiệm thu sản phẩm)
+### 2.1. Liên kết logic các Task song song (PDM)
+Kế thừa từ `02_bang_anh_xa_wbs_issues.md` và `03_danh_gia_va_can_bang_nguon_luc.md`, các gói việc không chạy tuần tự cứng nhắc mà **gối đầu song song có điều kiện bàn giao logic**:
 
-### 2.2. Bảng tính CPM (Đơn vị: Ngày lịch)
+- **Nhánh quản trị (`#1 → #2 → #3 → #4 → #5`):** Chạy tuần tự `FS` (Finish-to-Start), đã hoàn tất (`Done`).
+- **Song song `#6` & `#7` (`SS + Lag 3 ngày`, ràng buộc `FF + Lag 2 ngày`):**
+  - *Logic:* Hiếu làm form `#6` trước 3 ngày để chốt cấu trúc dữ liệu đầu vào; Tiên bắt đầu `#7` song song bằng **dữ liệu JSON mẫu** và dựng dịch vụ Express + OpenAI API. Chỉ nối luồng thật khi `#6` bàn giao 3 mẫu nhập.
+- **Song song `#7` & `#8` (`SS + Lag 4 ngày`, ràng buộc `FF + Lag 2 ngày`):**
+  - *Logic:* Vy dựng lưu trữ trạng thái trên **SQLite bằng lịch mẫu** song song với lúc Tiên hoàn thiện thuật toán `#7`. Chỉ kiểm tra lại tính đúng đắn của lịch mới khi `#7` bàn giao kết quả xếp lịch.
+- **Song song `#9` & `#10` (`SS + Lag 2 ngày`, ràng buộc `FF + Lag 2 ngày`):**
+  - *Logic:* Quang và Vy soạn khung báo cáo NCKH, hướng dẫn chạy demo và slide `#10` song song với quá trình Hiếu/Vy chạy 5 ca nghiệm thu `NT-01–NT-05` ở `#9`. Chỉ chốt kết luận đạt/chưa đạt sau khi `#9` kết thúc.
 
-| Issue | Tiền nhiệm (FS) | $D$ | $ES$ | $EF$ | $LS$ | $LF$ | $TF$ | $FF$ | Đường găng |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| #1 | — | 7 | 0 | 7 | 0 | 7 | 0 | 0 | **Có** |
-| #2 | #1 | 5 | 7 | 12 | 7 | 12 | 0 | 0 | **Có** |
-| #3 | #2 | 5 | 12 | 17 | 44 | 49 | 32 | 0 | Không |
-| #4 | #3 | 4 | 17 | 21 | 49 | 53 | 32 | 0 | Không |
-| #5 | #2, #3, #4 | 5 | 21 | 26 | 53 | 58 | 32 | 32 | Không |
-| #6 | #2 | 10 | 12 | 22 | 12 | 22 | 0 | 0 | **Có** |
-| #7 | #2, #6 | 13 | 22 | 35 | 22 | 35 | 0 | 0 | **Có** |
-| #8 | #6, #7 | 8 | 35 | 43 | 35 | 43 | 0 | 0 | **Có** |
-| #9 | #6, #7, #8 | 8 | 43 | 51 | 43 | 51 | 0 | 0 | **Có** |
-| #10 | #9 | 7 | 51 | 58 | 51 | 58 | 0 | 0 | **Có** |
+```mermaid
+flowchart LR
+    I1["#1 (7d)"] -->|FS| I2["#2 (5d)"]
+    I2 -->|FS| I3["#3 (5d)"]
+    I3 -->|FS| I4["#4 (4d)"]
+    I4 -->|FS| I5["#5 (5d)"]
+    I2 -->|FS| I6["#6 Frontend (10d)"]
+    I6 -->|"SS + 3d (JSON mẫu)"| I7["#7 AI & Xếp lịch (13d)"]
+    I7 -->|"SS + 4d (SQLite mẫu)"| I8["#8 Tiến độ (8d)"]
+    I8 -->|FS| I9["#9 Nghiệm thu NT (8d)"]
+    I9 -->|"SS + 2d (Khung báo cáo)"| I10["#10 Báo cáo & Slide (7d)"]
+```
+
+### 2.2. Bảng tính CPM có Task song song (Đơn vị: Ngày lịch)
+
+| Issue | Tiền nhiệm & Liên kết PDM | $D$ | $ES$ | $EF$ | $LS$ | $LF$ | $TF$ | Đường găng |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| #1 | — | 7 | 0 | 7 | 0 | 7 | 0 | **Có** |
+| #2 | #1 (`FS`) | 5 | 7 | 12 | 7 | 12 | 0 | **Có** |
+| #3 | #2 (`FS`) | 5 | 12 | 17 | 28 | 33 | 16 | Không |
+| #4 | #3 (`FS`) | 4 | 17 | 21 | 33 | 37 | 16 | Không |
+| #5 | #2, #3, #4 (`FS`) | 5 | 21 | 26 | 37 | 42 | 16 | Không |
+| #6 | #2 (`FS`) | 10 | 12 | 22 | 12 | 22 | 0 | **Có** |
+| #7 | #6 (`SS + 3d`) | 13 | 15 | 28 | 15 | 28 | 0 | **Có** |
+| #8 | #7 (`SS + 4d`) | 8 | 19 | 27 | 21 | 29 | 2 | Không |
+| #9 | #7 (`FS`), #8 (`FS`) | 8 | 28 | 36 | 28 | 36 | 0 | **Có** |
+| #10 | #9 (`SS + 2d`), #9 (`FF + 2d`) | 7 | 30 | 37 | 31 | 38 | 0 | **Có** |
 
 ### 2.3. Trả lời 2 câu hỏi cốt lõi
 1. **Dự án cần ít nhất bao nhiêu ngày lịch?**  
-   - Toàn dự án cần tối thiểu **58 ngày lịch**.  
-   - Riêng phần còn lại chưa hoàn thành (`#6–#10`) cần tối thiểu **46 ngày lịch** (tính từ ngày bắt đầu lại `21/12/2026`).
+   - Với mô hình có **task song song gối đầu**, toàn dự án cần tối thiểu **38 ngày lịch** (so với 58 ngày nếu làm tuần tự).  
+   - Riêng phần còn lại chưa hoàn thành (`#6–#10`) cần tối thiểu **26–30 ngày lịch** (tính từ ngày `21/12/2026`).
 2. **Chuỗi công việc nào không được phép trễ (Đường găng)?**  
-   - Chuỗi đường găng: **`#1 → #2 → #6 → #7 → #8 → #9 → #10`** (với $TF = 0$). Bất kỳ sự chậm trễ nào ở `#6, #7, #8, #9, #10` đều đẩy ngày kết thúc dự án lùi tương ứng.
+   - Chuỗi đường găng: **`#1 → #2 → #6 → #7 → #9 → #10`** (với $TF = 0$). `#8` có $TF = 2$ ngày dự trữ nhờ chạy song song với `#7`.
 
 ---
 
@@ -70,31 +88,25 @@ Kế thừa trực tiếp từ cột `Depends on` trong `02_bang_anh_xa_wbs_issu
 
 ### 3.1. Tính xác suất hoàn thành đúng hạn (Z-score)
 - Độ lệch chuẩn hợp nhất phần còn lại (`#6–#10`): $\sigma_{\text{tổng}} = \sqrt{158,67} = 12,60\text{ giờ} \approx 3,18\text{ ngày lịch}$ (quy đổi theo quỹ 27,75 h/tuần).
-- **So với mốc gốc 27/12/2026 (còn 7 ngày):** Không khả thi ($46 > 7$ ngày, $Z < 0$, xác suất $\approx 0\%$).
+- **So với mốc gốc 27/12/2026 (còn 7 ngày):** Không khả thi ($26 > 7$ ngày, $Z < 0$, xác suất $\approx 0\%$).
 - **So với lịch đề xuất 8 tuần (21/12/2026 – 14/02/2027 = 56 ngày):**
-  $$Z = \frac{56 - 46}{3,18} \approx +3,14 \implies P(\text{đúng hạn}) > 99,9\%$$
+  $$Z = \frac{56 - 26}{3,18} \approx +9,43 \implies P(\text{đúng hạn}) > 99,9\%$$
 
 ### 3.2. Phương án Nén tiến độ (Trả lời câu hỏi cốt lõi số 3)
-Khi cần rút ngắn tiến độ mà **không xóa gói WBS**, nhóm áp dụng **Fast Tracking** (cho các gói trên đường găng chạy gối đầu bằng dữ liệu mẫu):
-1. **`#6` & `#7` (SS + Lag 3 ngày):** Tiên dựng dịch vụ Express + OpenAI API bằng dữ liệu JSON mẫu song song lúc Hiếu hoàn thiện form `#6` $\rightarrow$ rút ngắn **~7 ngày**.
-2. **`#7` & `#8` (SS + Lag 4 ngày):** Vy dựng lưu trạng thái SQLite bằng lịch mẫu song song lúc Tiên hoàn thiện thuật toán `#7` $\rightarrow$ rút ngắn **~4 ngày**.
-3. **`#9` & `#10` (SS + Lag 2 ngày):** Quang và Vy soạn khung báo cáo và slide song song lúc chạy nghiệm thu `#9` $\rightarrow$ rút ngắn **~5 ngày**.
-- **Kết quả sau nén:** Phần còn lại `#6–#10` rút từ **46 ngày** xuống còn **~30 ngày** (toàn dự án còn **~42 ngày**).  
+Nhóm đã áp dụng **Fast Tracking** (cho các gói `#6 ↔ #7`, `#7 ↔ #8`, `#9 ↔ #10` chạy gối đầu bằng dữ liệu mẫu như mục 2.1), giúp rút ngắn phần còn lại từ **46 ngày** xuống còn **26–30 ngày**.  
 - **Rủi ro đánh đổi:** Nếu cấu trúc dữ liệu đầu ra của `#6` hoặc `#7` thay đổi khi tích hợp thật, `#7` và `#8` phải sửa lại mã nối luồng.
 
 ---
 
 ## 4. Đồng Bộ Schedule Baseline Lên GitHub Projects
 
-Để đảm bảo nguyên tắc **"Mọi ngày Start Date / Target Date trên GitHub Projects phải khớp với bảng tính CPM"**, nhóm cập nhật lại ngày cho 5 Issue còn lại (`#6–#10`, tính từ `21/12/2026` theo lịch CPM chuẩn không nén):
+Bảng `Start Date` và `Target Date` trên GitHub Projects (Roadmap) khớp với lịch CPM có task song song (bắt đầu từ `21/12/2026`):
 
-| Issue | Tên gói công việc | Start Date mới | Target Date mới | Duration ($D$) |
-|---|---|---|---|---:|
+| Issue | Tên gói công việc | Start Date | Target Date | Ghi chú song song |
+|---|---|---|---|---|
 | #1–#5 | Các gói khởi tạo & phạm vi (Done) | 30/11/2026 | 06/12/2026 | Giữ nguyên |
-| #6 | Xây dựng màn hình nhập và chỉnh kế hoạch | **21/12/2026** | **30/12/2026** | 10 ngày |
-| #7 | Tích hợp gợi ý AI và xếp phiên học | **31/12/2026** | **12/01/2027** | 13 ngày |
-| #8 | Theo dõi tiến độ và lập lại lịch | **13/01/2027** | **20/01/2027** | 8 ngày |
-| #9 | Chạy nghiệm thu NT-01 đến NT-05 | **21/01/2027** | **28/01/2027** | 8 ngày |
-| #10 | Tổng hợp báo cáo và hướng dẫn chạy demo | **29/01/2027** | **04/02/2027** | 7 ngày |
-
-> **Việc cần làm ngay trên GitHub Projects:** Vào Project #5 (View Roadmap), cập nhật `Start Date` và `Target Date` của `#6–#10` khớp đúng bảng trên, sau đó chụp ảnh Roadmap lưu vào thư mục `04-lich-bieu-cpm/images/` để hoàn tất minh chứng.
+| #6 | Xây dựng màn hình nhập và chỉnh kế hoạch | **21/12/2026** | **30/12/2026** | Chốt form & 3 mẫu nhập |
+| #7 | Tích hợp gợi ý AI và xếp phiên học | **24/12/2026** | **05/01/2027** | Gối đầu `SS + 3d` với `#6` |
+| #8 | Theo dõi tiến độ và lập lại lịch | **28/12/2026** | **04/01/2027** | Gối đầu `SS + 4d` với `#7` |
+| #9 | Chạy nghiệm thu NT-01 đến NT-05 | **06/01/2027** | **13/01/2027** | Chạy sau khi `#7, #8` xong |
+| #10 | Tổng hợp báo cáo và hướng dẫn chạy demo | **08/01/2027** | **15/01/2027** | Gối đầu `SS + 2d` với `#9` |
