@@ -43,7 +43,7 @@ Nếu một người giảm 2 giờ rảnh trong tuần thi, trừ tiếp 1,5 gi
 
 ## Ma trận kỹ năng dự kiến
 
-Thang 1–5: 1 mới làm quen, 2 cần kèm, 3 làm phần thông thường, 4 làm độc lập, 5 có thể hướng dẫn người khác. Đây là điểm dự kiến, chờ từng thành viên tự xác nhận.
+Thang 1–4 (phạm vi sinh viên, mức 4 là trần): 1 chưa biết hoặc cần hướng dẫn nhiều; 2 hiểu cơ bản, chưa tự làm trọn vẹn; 3 làm được việc cơ bản độc lập; 4 thành thạo, xử lý được vấn đề phức tạp và kèm được bạn. Không dùng mức 5. Đây là điểm dự kiến, chờ từng thành viên tự xác nhận.
 
 | Kỹ năng | Quang | Huyền | Tiên | Hiếu | Vy |
 | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Ngày 17/12/2026, nhóm xác nhận cả 5 người có đủ quỹ T1–T8 sau 
 | Frontend | Nhập thiếu hạn và nhập sai giờ | Chỉ đúng trường cần sửa, dữ liệu hợp lệ vẫn còn |
 | QA | Tái hiện lỗi trùng lịch ở NT-05 | Ghi đủ phiên bản, dữ liệu, bước chạy và kết quả |
 
-Điểm 3 cần minh chứng làm được việc thông thường theo hướng dẫn. Điểm 4 cần minh chứng xử lý được lỗi thường gặp độc lập. Mỗi thành viên tự rà điểm trước khi chốt ma trận.
+Điểm 3 cần minh chứng làm được việc cơ bản độc lập; điểm 4 cần minh chứng xử lý được vấn đề phức tạp và kèm được thành viên khác. Vì là sinh viên, thang chỉ dùng 1–4, không kỳ vọng mức 5; mỗi thành viên tự rà điểm trước khi chốt ma trận.
 
 Chọn máy demo chính và một máy dự phòng. Chạy cùng bộ dữ liệu giả lập trên cả hai máy. Xác nhận người tích hợp có quyền truy cập kho, người kiểm thử mở được issue và khóa API nằm trong cấu hình cục bộ.
 
