@@ -115,3 +115,41 @@ gantt
 1. **Ưu tiên Fast Tracking ít rủi ro (`-4 đến -5 ngày`, `0 VNĐ`):** Chạy sớm `#9` ở phần chuẩn bị 5 bộ dữ liệu giả lập + test UI/SQLite (`#6`, `#8`) song song `3–4` ngày cuối của `#7`; đồng thời dựng sẵn khung báo cáo và slide ở `#10` song song với `#9` (chỉ chừa `1 ngày` cuối điền số liệu thật).
 2. **Bổ sung Crashing cục bộ (`-2 đến -3 ngày`):** Giải ngân quỹ dự phòng `15%` để tách Vy gánh phần thuật toán TypeScript của `#7` và Hiếu gánh phần kiểm thử hồi quy của `#9`, giữ Utilization ở ngưỡng chấp nhận được (`≤ 110%` cục bộ) và tránh làm `#8` biến thành đường găng mới.
 3. **Liên hệ mốc quản trị:** Trên khung gốc `27/12/2026` vốn đã thiếu nguồn lực ($Z = -3,20$), nén tiến độ vẫn không đưa dự án về kịp `27/12`; do đó nhóm vẫn giữ đề xuất áp dụng **lịch 8 tuần (`21/12/2026 – 14/02/2027`)** đã chứng minh mức tin cậy $P > 99,99\%$ ở [tệp 02](./02_mang_cong_viec_va_duong_gang_cpm.md).
+
+---
+
+## Phần 3 — Schedule Baseline & Đối chiếu GitHub Projects Roadmap
+
+### 3.1. Bảng Schedule Baseline cuối & Đối chiếu Deadline 3 Milestone
+
+Áp dụng phương án được chọn ở Phần 2 (**Kết hợp Fast Tracking + Crashing có chọn lọc**, tổng $D_{\text{CP}} = 38$ ngày tính từ mốc chuẩn hóa $t = 0$ tại `2026-11-30`), đối chiếu với Deadline 3 Milestone trên [Cấu hình GitHub Project](../02-github-projects/01_cau_hinh_github_project.md) (`1.1`: `2026-12-06`, `1.2`: `2026-12-20`, `1.3`: `2026-12-27`):
+
+| WBS | Issue | Milestone (Deadline) | Start Date (sau nén) | Target Date (sau nén) | Đối chiếu Deadline Milestone |
+|---|---|---|---|---|---|
+| 1.1.1 | `#1` | `1.1` (`2026-12-06`) | `2026-11-30` | `2026-12-07` | Trên CPM vượt `+1` ngày (`2026-12-07 > 2026-12-06`); thực tế đã `Done` đúng hạn |
+| 1.1.2 | `#2` | `1.1` (`2026-12-06`) | `2026-12-07` | `2026-12-12` | Trên CPM vượt `+6` ngày (`2026-12-12 > 2026-12-06`); thực tế đã `Done` đúng hạn |
+| 1.1.3 | `#3` | `1.1` (`2026-12-06`) | `2026-12-12` | `2026-12-17` | Trên CPM vượt `+11` ngày (`2026-12-17 > 2026-12-06`); thực tế đã `Done` đúng hạn |
+| 1.1.4 | `#4` | `1.1` (`2026-12-06`) | `2026-12-17` | `2026-12-21` | Trên CPM vượt `+15` ngày (`2026-12-21 > 2026-12-06`); thực tế đã `Done` đúng hạn |
+| 1.1.5 | `#5` | `1.1` (`2026-12-06`) | `2026-12-21` | `2026-12-26` | Trên CPM vượt `+20` ngày (`2026-12-26 > 2026-12-06`); thực tế đã `Done` đúng hạn |
+| 1.2.1 | `#6` | `1.2` (`2026-12-20`) | `2026-12-12` | `2026-12-22` | Vượt hạn Milestone `1.2` `+2` ngày (`2026-12-22 > 2026-12-20`) |
+| 1.2.2 | `#7` | `1.2` (`2026-12-20`) | `2026-12-15` | | Vượt hạn Milestone `1.2` (Phần 2 ràng buộc $EF_7 \ge 28$, tức $\ge$ `2026-12-28`) |
+| 1.2.3 | `#8` | `1.2` (`2026-12-20`) | | | Vượt hạn Milestone `1.2` (Phần 2 nêu $EF_8 = 27$ hoặc $34$, đều $>$ `2026-12-20`) |
+| 1.3.1 | `#9` | `1.3` (`2026-12-27`) | | | Chờ chốt ngày cụ thể sau khi khóa $EF_7$ và số ngày chạy sớm |
+| 1.3.2 | `#10` | `1.3` (`2026-12-27`) | | `2027-01-07` | Vượt hạn Milestone `1.3` `+11` ngày (`2027-01-07 > 2026-12-27`; đề xuất dời sang lịch 8 tuần `21/12/2026 – 14/02/2027`) |
+
+### 3.2. Đối chiếu đồng bộ GitHub Project #5 (`Issues #1–#10`)
+
+- [ ] `#1` (`1.1.1`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#2` (`1.1.2`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#3` (`1.1.3`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#4` (`1.1.4`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#5` (`1.1.5`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#6` (`1.2.1`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#7` (`1.2.2`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#8` (`1.2.3`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#9` (`1.3.1`) — Chờ đối chiếu trên GitHub Project #5
+- [ ] `#10` (`1.3.2`) — Chờ đối chiếu trên GitHub Project #5
+
+### 3.3. Minh chứng GitHub Projects Roadmap
+
+![GitHub Projects Roadmap Baseline](./images/roadmap_baseline.png)
