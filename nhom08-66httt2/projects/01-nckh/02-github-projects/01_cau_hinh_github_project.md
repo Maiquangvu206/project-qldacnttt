@@ -18,6 +18,8 @@ Hạn milestone 1.2 đang sớm hơn Target Date của #8 trong ảnh một ngà
 
 Ngày 17/12/2026 nhóm dời Milestone 1.2 từ 19/12 đến 20/12 để khớp hạn #8. Giữ nguyên ngày từng Issue và mốc cuối 27/12. Ảnh ngày 13/12 là minh chứng lịch sử. Xem [bảng hiện hành](./02_bang_anh_xa_wbs_issues.md) để đối chiếu thay đổi.
 
+Ngày 25/12/2026, theo Task 04, nhóm chốt lại Due Date 3 Milestone theo EF của gói cuối trong từng Milestone: `1.1` → `26/12/2026` (EF #5 = 26), `1.2` → `28/12/2026` (EF #7 = 28), `1.3` → `07/01/2027` (EF #10 = 38). Trường `Start Date` và `Target Date` của 10 Issue trên Project #5 cũng được đồng bộ theo CPM baseline tại [Schedule Baseline Task 04](../04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md). Bảng Milestone phía trên là mốc lịch sử Task 02.
+
 ## Labels và Custom Fields
 
 - **Cảnh báo tiến độ** (Text) ghi ngày rà, nguy cơ và việc tiếp theo cho #6–#10. Xem trong chi tiết từng mục trên Project. Quang cập nhật sau mỗi lần rà hạn.

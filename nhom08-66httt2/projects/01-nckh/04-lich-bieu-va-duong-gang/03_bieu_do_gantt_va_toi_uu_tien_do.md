@@ -120,36 +120,44 @@ gantt
 
 ## Phần 3 — Schedule Baseline & Đối chiếu GitHub Projects Roadmap
 
+> **Cập nhật đồng bộ ngày `25/12/2026` (Quang – PM):** Due Date 3 Milestone và trường `Start Date` / `Target Date` của 10 Issue trên GitHub Project #5 đã được chốt lại theo đúng **CPM baseline** (`ES`/`EF`, mốc $t = 0$ tại `2026-11-30`). Đây là mốc điều phối chính thức của Task 04; toàn bộ nằm trong lịch 8 tuần đề xuất `21/12/2026 – 14/02/2027`.
+
 ### 3.1. Bảng Schedule Baseline cuối & Đối chiếu Deadline 3 Milestone
 
-Áp dụng phương án được chọn ở Phần 2 (**Kết hợp Fast Tracking + Crashing có chọn lọc**, tổng $D_{\text{CP}} = 38$ ngày tính từ mốc chuẩn hóa $t = 0$ tại `2026-11-30`), đối chiếu với Deadline 3 Milestone trên [Cấu hình GitHub Project](../02-github-projects/01_cau_hinh_github_project.md) (`1.1`: `2026-12-06`, `1.2`: `2026-12-20`, `1.3`: `2026-12-27`):
+Áp dụng phương án được chọn ở Phần 2 (**Kết hợp Fast Tracking + Crashing có chọn lọc**, tổng $D_{\text{CP}} = 38$ ngày tính từ mốc chuẩn hóa $t = 0$ tại `2026-11-30`, kết thúc `2027-01-07`). Quy tắc cập nhật Due Date Milestone: lấy **EF của gói có EF lớn nhất trong Milestone** — `1.1`: EF `#5` = 26 → `2026-12-26`; `1.2`: EF `#7` = 28 (muộn nhất, `#8` EF 27) → `2026-12-28`; `1.3`: EF `#10` = 38 → `2027-01-07`.
 
-| WBS | Issue | Milestone (Deadline) | Start Date (sau nén) | Target Date (sau nén) | Đối chiếu Deadline Milestone |
+| WBS | Issue | Milestone (Due Date mới) | Start Date | Target Date | Đối chiếu với Milestone |
 |---|---|---|---|---|---|
-| 1.1.1 | `#1` | `1.1` (`2026-12-06`) | `2026-11-30` | `2026-12-07` | Trên CPM vượt `+1` ngày (`2026-12-07 > 2026-12-06`); thực tế đã `Done` đúng hạn |
-| 1.1.2 | `#2` | `1.1` (`2026-12-06`) | `2026-12-07` | `2026-12-12` | Trên CPM vượt `+6` ngày (`2026-12-12 > 2026-12-06`); thực tế đã `Done` đúng hạn |
-| 1.1.3 | `#3` | `1.1` (`2026-12-06`) | `2026-12-12` | `2026-12-17` | Trên CPM vượt `+11` ngày (`2026-12-17 > 2026-12-06`); thực tế đã `Done` đúng hạn |
-| 1.1.4 | `#4` | `1.1` (`2026-12-06`) | `2026-12-17` | `2026-12-21` | Trên CPM vượt `+15` ngày (`2026-12-21 > 2026-12-06`); thực tế đã `Done` đúng hạn |
-| 1.1.5 | `#5` | `1.1` (`2026-12-06`) | `2026-12-21` | `2026-12-26` | Trên CPM vượt `+20` ngày (`2026-12-26 > 2026-12-06`); thực tế đã `Done` đúng hạn |
-| 1.2.1 | `#6` | `1.2` (`2026-12-20`) | `2026-12-12` | `2026-12-22` | Vượt hạn Milestone `1.2` `+2` ngày (`2026-12-22 > 2026-12-20`) |
-| 1.2.2 | `#7` | `1.2` (`2026-12-20`) | `2026-12-15` | | Vượt hạn Milestone `1.2` (Phần 2 ràng buộc $EF_7 \ge 28$, tức $\ge$ `2026-12-28`) |
-| 1.2.3 | `#8` | `1.2` (`2026-12-20`) | | | Vượt hạn Milestone `1.2` (Phần 2 nêu $EF_8 = 27$ hoặc $34$, đều $>$ `2026-12-20`) |
-| 1.3.1 | `#9` | `1.3` (`2026-12-27`) | | | Chờ chốt ngày cụ thể sau khi khóa $EF_7$ và số ngày chạy sớm |
-| 1.3.2 | `#10` | `1.3` (`2026-12-27`) | | `2027-01-07` | Vượt hạn Milestone `1.3` `+11` ngày (`2027-01-07 > 2026-12-27`; đề xuất dời sang lịch 8 tuần `21/12/2026 – 14/02/2027`) |
+| 1.1.1 | `#1` | `1.1` (`2026-12-26`) | `2026-11-30` | `2026-12-07` | Trong hạn Milestone `1.1` |
+| 1.1.2 | `#2` | `1.1` (`2026-12-26`) | `2026-12-07` | `2026-12-12` | Trong hạn Milestone `1.1` |
+| 1.1.3 | `#3` | `1.1` (`2026-12-26`) | `2026-12-12` | `2026-12-17` | Trong hạn Milestone `1.1` |
+| 1.1.4 | `#4` | `1.1` (`2026-12-26`) | `2026-12-17` | `2026-12-21` | Trong hạn Milestone `1.1` |
+| 1.1.5 | `#5` | `1.1` (`2026-12-26`) | `2026-12-21` | `2026-12-26` | Đúng bằng hạn Milestone `1.1` (EF cuối = 26) |
+| 1.2.1 | `#6` | `1.2` (`2026-12-28`) | `2026-12-12` | `2026-12-22` | Trong hạn Milestone `1.2` |
+| 1.2.2 | `#7` | `1.2` (`2026-12-28`) | `2026-12-15` | `2026-12-28` | Đúng bằng hạn Milestone `1.2` (EF cuối = 28) |
+| 1.2.3 | `#8` | `1.2` (`2026-12-28`) | `2026-12-19` | `2026-12-27` | Trong hạn Milestone `1.2` (EF 27) |
+| 1.3.1 | `#9` | `1.3` (`2027-01-07`) | `2026-12-28` | `2027-01-05` | Trong hạn Milestone `1.3` |
+| 1.3.2 | `#10` | `1.3` (`2027-01-07`) | `2026-12-31` | `2027-01-07` | Đúng bằng hạn Milestone `1.3` (EF cuối = 38) |
+
+*Ghi chú lịch sử:* trước cập nhật, 3 Milestone tạm giữ Due Date theo kế hoạch Task 02 (`1.1`: `2026-12-06`, `1.2`: `2026-12-20`, `1.3`: `2026-12-27`). Các mốc này không khớp EF CPM nên đã được thay bằng bảng trên; lịch 8 tuần `21/12/2026 – 14/02/2027` vẫn là khung thời gian cho phép đang áp dụng.
 
 ### 3.2. Đối chiếu đồng bộ GitHub Project #5 (`Issues #1–#10`)
 
-- [ ] `#1` (`1.1.1`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#2` (`1.1.2`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#3` (`1.1.3`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#4` (`1.1.4`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#5` (`1.1.5`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#6` (`1.2.1`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#7` (`1.2.2`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#8` (`1.2.3`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#9` (`1.3.1`) — Chờ đối chiếu trên GitHub Project #5
-- [ ] `#10` (`1.3.2`) — Chờ đối chiếu trên GitHub Project #5
+Đối chiếu trực tiếp qua GitHub API ngày `25/12/2026`: cả 10 Issue đều khớp `Start Date` và `Target Date` với bảng 3.1; không có Issue nào ngoài `#1–#10` mang nhãn `critical-path` (CR-01 `#11` giữ `out-of-scope`, không có ngày triển khai).
+
+- [x] `#1` (`1.1.1`) — Start `2026-11-30`, Target `2026-12-07`; label `critical-path` (đường găng)
+- [x] `#2` (`1.1.2`) — Start `2026-12-07`, Target `2026-12-12`; label `critical-path` (đường găng)
+- [x] `#3` (`1.1.3`) — Start `2026-12-12`, Target `2026-12-17`; không gắn `critical-path` (TF = 12)
+- [x] `#4` (`1.1.4`) — Start `2026-12-17`, Target `2026-12-21`; không gắn `critical-path` (TF = 12)
+- [x] `#5` (`1.1.5`) — Start `2026-12-21`, Target `2026-12-26`; không gắn `critical-path` (TF = 12)
+- [x] `#6` (`1.2.1`) — Start `2026-12-12`, Target `2026-12-22`; label `critical-path` (đường găng)
+- [x] `#7` (`1.2.2`) — Start `2026-12-15`, Target `2026-12-28`; label `critical-path` (đường găng)
+- [x] `#8` (`1.2.3`) — Start `2026-12-19`, Target `2026-12-27`; không gắn `critical-path` (TF = 1)
+- [x] `#9` (`1.3.1`) — Start `2026-12-28`, Target `2027-01-05`; label `critical-path` (đường găng)
+- [x] `#10` (`1.3.2`) — Start `2026-12-31`, Target `2027-01-07`; label `critical-path` (đường găng)
 
 ### 3.3. Minh chứng GitHub Projects Roadmap
+
+Ảnh chụp Roadmap View ngày `25/12/2026` sau khi đồng bộ: đủ 10 thanh từ `30/11/2026` đến `07/01/2027`; CR-01 `#11` không có thanh lịch. Ảnh lưu tại `images/roadmap_baseline.png`.
 
 ![GitHub Projects Roadmap Baseline](./images/roadmap_baseline.png)
